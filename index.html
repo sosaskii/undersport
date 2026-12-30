@@ -1,0 +1,701 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Under Sport Chlef</title>
+<meta name="claude:search" content="Site vitrine d'un magasin de sport et de baskets à Chlef, en Algérie. On y parcourt les rayons et les articles du magasin en photo avec leurs prix, on prépare un message de commande à envoyer sur WhatsApp et on trouve l'adresse et les téléphones du magasin. Ouverture noire avec une basket en vedette, puis mise en page blanche et épurée avec de fines touches de rouge, dans l'esprit des grands sites de sportswear.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@100..125,400..700&display=swap" rel="stylesheet">
+<style>
+/* Plan : une scène noire éclairée pour la basket vedette, puis du blanc et de grandes images. Titres larges et droits, rouge du logo réservé aux promos et à l'état actif. */
+:root{--noir:#000;--blanc:#fff;--rouge:#E11213;--texte:#1F1F1F;--second:#5E5C5A;--filet:#E3E2E0;--tuile:#F5F5F4;--sur-noir:#B9B7B4;--police:"Archivo","Helvetica Neue",Helvetica,Arial,sans-serif;--doux:cubic-bezier(.2,.7,.1,1);color-scheme:light}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{margin:0;background:var(--blanc);color:var(--texte);font:400 16px/1.5 var(--police);-webkit-text-size-adjust:100%;-webkit-font-smoothing:antialiased}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit}
+h1,h2,h3,p,figure{margin:0}
+h1,h2,h3{font-weight:500;color:var(--noir);text-wrap:balance}
+.bloc{width:min(1280px,100% - 40px);margin-inline:auto}
+.t2{font-size:clamp(28px,3.6vw,46px);line-height:1.05;letter-spacing:-.025em;font-weight:600;font-stretch:118%}
+.filet{display:block;position:absolute;left:0;right:0;top:0;height:1px;background:var(--noir)}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 24px;border-radius:999px;border:1px solid var(--noir);background:var(--noir);color:var(--blanc);font:500 16px/1.2 var(--police);text-align:center;text-decoration:none;cursor:pointer;transition:background-color .25s,color .25s,border-color .25s}
+.btn:hover{background:#3A3A3A;border-color:#3A3A3A}
+.btn-clair{background:transparent;color:var(--noir)}
+.btn-clair:hover{background:var(--noir);border-color:var(--noir);color:var(--blanc)}
+.glisse-trait{text-decoration:none;background:linear-gradient(currentColor,currentColor) 0 100%/0 1px no-repeat;transition:background-size .35s var(--doux)}
+.glisse-trait:hover{background-size:100% 1px}
+:focus-visible{outline:2px solid var(--rouge);outline-offset:3px}
+html.anim [data-entree]{transform:translateY(64px) scale(.95);transition:transform 1.1s var(--doux);transition-delay:calc(var(--i,0)*70ms)}
+html.anim .filet{transform:scaleX(0);transform-origin:left;transition:transform 1.1s var(--doux);transition-delay:calc(var(--i,0)*70ms)}
+html.anim [data-entree].vu,html.anim .filet.vu{transform:none}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<style>
+.tete{position:sticky;top:0;z-index:20;background:var(--noir);color:var(--blanc)}
+.tete .bloc{display:flex;align-items:center;gap:24px;height:68px}
+.tete-logo img{height:50px;width:auto;margin-left:-8px}
+.tete nav{display:flex;gap:22px;margin-left:auto;font-size:15px}
+.tete nav a{padding:8px 0;color:var(--blanc)}
+.tete nav .plus{display:none}
+@media (min-width:860px){.tete nav{gap:36px}.tete nav .plus{display:inline}}
+</style>
+<header class="tete" id="tete">
+  <div class="bloc">
+    <a class="tete-logo" href="#accueil" aria-label="Under Sport Chlef, retour en haut de page"><img src="logo.png" alt="Under Sport Chlef" width="405" height="175"></a>
+    <nav aria-label="Sections du site">
+      <a class="glisse-trait" href="#arrivages">Articles</a>
+      <a class="glisse-trait plus" href="#commander">Commander</a>
+      <a class="glisse-trait" href="#magasin">Le magasin</a>
+    </nav>
+  </div>
+</header>
+
+<style>
+.hero{background:radial-gradient(56% 62% at 68% 46%,#4A4B4E 0%,#1D1E20 58%,#000 100%) #000;color:var(--blanc);overflow:hidden}
+.hero .bloc{display:grid;padding-block:36px 32px}
+.hero h1{color:var(--blanc);font-size:clamp(40px,11.4vw,92px);line-height:.96;letter-spacing:-.035em;font-weight:650;font-stretch:122%}
+.hero .chapo{margin-top:16px;max-width:36ch;font-size:17px;line-height:1.5;color:#D2D2D4}
+.hero-actions{display:flex;flex-wrap:wrap;gap:10px;margin-top:24px}
+.hero .btn{background:var(--blanc);border-color:var(--blanc);color:var(--noir)}
+.hero .btn:hover{background:#DCDCDD;border-color:#DCDCDD}
+.hero .btn-clair{background:transparent;color:var(--blanc)}
+.hero .btn-clair:hover{background:var(--blanc);color:var(--noir)}
+.scene{position:relative;min-width:0}
+.scene-img{display:grid;aspect-ratio:1.35;width:100%;padding:0;border:0;background:none;cursor:pointer;place-items:center}
+.scene-img img{grid-area:1/1;max-width:100%;max-height:100%;width:100%;height:100%;object-fit:contain;filter:drop-shadow(0 34px 26px rgba(0,0,0,.6));opacity:0;transform:translateX(9%) rotate(3deg);transition:opacity .45s,transform .95s var(--doux)}
+.scene-img img.actif{opacity:1;transform:none}
+.scene-bas{display:flex;align-items:flex-end;justify-content:space-between;gap:16px;border-top:1px solid #55565A;padding-top:14px}
+.scene-nom{font-size:18px;font-weight:600}
+.scene-prix{color:#D2D2D4}
+.scene-prix s{margin-left:6px;color:#A2A3A7}
+.scene-prix small{display:block;font-size:13px}
+.scene-choix{display:flex;gap:6px}
+.scene-choix button{width:64px;height:48px;padding:5px;border:1px solid #55565A;border-radius:2px;background:none;cursor:pointer;transition:border-color .25s}
+.scene-choix button[aria-pressed="true"]{border-color:var(--blanc);box-shadow:inset 0 -2px var(--rouge)}
+.scene-choix img{width:100%;height:100%;object-fit:contain}
+@media (max-width:859px){.hero-texte{display:contents}.hero h1{order:1}.scene{order:2;margin-block:6px 0}.hero .chapo{order:3}.hero-actions{order:4}}
+@media (min-width:860px){.hero .bloc{grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:0 24px;align-items:center;padding-block:44px 48px}.hero h1{font-size:clamp(52px,6.5vw,92px);position:relative;z-index:1}.hero-texte{position:relative;z-index:1}.scene-img{width:112%;margin-left:-8%}}
+.hero .m{display:inline-block;overflow:hidden;padding:.06em .04em .16em 0;margin-bottom:-.16em;vertical-align:top}
+.hero .m i{display:inline-block;font-style:normal;animation:leve 1.1s cubic-bezier(.16,1,.3,1) both}
+.hero .m:nth-child(2) i{animation-delay:.09s}.hero .m:nth-child(3) i{animation-delay:.18s}.hero .m:nth-child(4) i{animation-delay:.27s}
+.hero .chapo,.hero-actions,.scene-bas{animation:fondu 1s .75s both}
+.scene-img{animation:allume 1.9s cubic-bezier(.16,1,.3,1) both}
+.scene{will-change:transform}
+@keyframes leve{from{transform:translateY(115%)}}
+@keyframes fondu{from{opacity:0}}
+@keyframes allume{0%{filter:brightness(0);transform:translateX(16%) scale(1.22)}45%{filter:brightness(.35)}100%{filter:brightness(1);transform:none}}
+</style>
+<section class="hero" id="accueil">
+  <div class="bloc">
+    <div class="hero-texte">
+      <h1 aria-label="Le sport original, livré partout."><span aria-hidden="true"><span class="m"><i>Le sport</i></span> <span class="m"><i>original,</i></span> <span class="m"><i>livré</i></span> <span class="m"><i>partout.</i></span></span></h1>
+      <p class="chapo">Baskets, doudounes et pantalons des grandes marques. Au magasin de Chlef ou livrés dans les 58 wilayas.</p>
+      <div class="hero-actions" id="hero-actions">
+        <a class="btn" href="#arrivages">Voir les articles</a>
+        <a class="btn btn-clair" href="https://wa.me/213778152187?text=Bonjour%20Under%20Sport%20Chlef%2C%20je%20souhaite%20passer%20une%20commande.">Commander sur WhatsApp</a>
+      </div>
+    </div>
+    <div class="scene">
+      <button type="button" class="scene-img" id="scene-img" aria-label="Voir l'article Puma RS-X">
+        <img class="actif" src="produits/puma-rsx-hero.webp" alt="" data-art="puma-rsx">
+        <img src="produits/adidas-originals-hero.webp" alt="" data-art="adidas-originals">
+        <img src="produits/champion-hero.webp" alt="" data-art="champion">
+      </button>
+      <div class="scene-bas">
+        <div aria-live="polite"><p class="scene-nom" id="scene-nom">Puma RS-X</p><p class="scene-prix" id="scene-prix"></p></div>
+        <div class="scene-choix" role="group" aria-label="Changer de basket">
+          <button type="button" aria-pressed="true" aria-label="Puma RS-X"><img src="produits/puma-rsx-hero.webp" alt=""></button>
+          <button type="button" aria-pressed="false" aria-label="Adidas Originals"><img src="produits/adidas-originals-hero.webp" alt=""></button>
+          <button type="button" aria-pressed="false" aria-label="Champion Rebound basse"><img src="produits/champion-hero.webp" alt=""></button>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<style>
+.recit{background:var(--noir);color:var(--blanc)}
+.recit-scene{padding:24px 20px 72px;display:grid;gap:40px;justify-items:center;text-align:center}
+.recit h2{color:var(--blanc);font-size:clamp(32px,6.4vw,84px);line-height:1;letter-spacing:-.035em;font-weight:650;font-stretch:118%}
+.recit-photo{width:min(760px,88vw);filter:drop-shadow(0 40px 34px rgba(0,0,0,.7))}
+.recit-photo img{width:100%}
+.carte58 h2{font-variant-numeric:tabular-nums}
+.carte58 ul{display:flex;flex-wrap:wrap;justify-content:center;gap:.18em .85em;max-width:1120px;margin:clamp(18px,3vw,36px) auto 0;padding:0;list-style:none;font-size:clamp(15px,2vw,28px);line-height:1.35;font-weight:600;letter-spacing:-.01em}
+.carte58 li.depart{color:#FF4A45}
+html.recit-on .recit{height:360vh}
+html.recit-on .recit-scene{position:sticky;top:0;display:block;height:100vh;height:100svh;padding:0;overflow:hidden}
+html.recit-on .recit-scene>*{position:absolute;will-change:transform,opacity}
+html.recit-on .ligne{left:20px;right:20px;top:max(92px,14vh)}
+html.recit-on .recit-photo{--l:min(620px,88vw,74vh);left:50%;top:60%;margin-left:calc(var(--l)/-2);width:var(--l)}
+@media (min-width:860px){html.recit-on .ligne{top:max(100px,15vh);font-size:min(4.7vw,72px)}}
+html.recit-on .carte58{left:20px;right:20px;top:calc(50% + 34px);translate:0 -50%;opacity:0}
+html.recit-on .carte58 li{opacity:.2;transition:opacity .4s}
+html.recit-on .carte58 li.lu{opacity:1}
+</style>
+<section class="recit" id="recit" aria-label="Du magasin de Chlef aux 58 wilayas">
+  <div class="recit-scene">
+    <h2 class="ligne" id="rc-1">Original jusque dans les détails.</h2>
+    <h2 class="ligne" id="rc-2">Photographié chez nous, à Chlef.</h2>
+    <div class="recit-photo" id="rc-photo"><img src="produits/adidas-originals-hero.webp" alt="Une paire d'Adidas Originals beige, noir et ocre" width="1200" height="798"></div>
+    <div class="carte58" id="rc-58"><h2><span id="rc-n">58</span> wilayas livrées.</h2><ul id="rc-liste"></ul></div>
+  </div>
+</section>
+
+<style>
+.rayons{padding-block:clamp(20px,2.4vw,32px) 0}
+.rayons .bloc{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.rayon{position:relative;display:block;width:100%;aspect-ratio:4/5;padding:0;border:0;background:var(--tuile);overflow:hidden;text-align:left;font:inherit;color:var(--noir);cursor:pointer}
+.rayon img{position:absolute;left:0;top:-6%;width:100%;height:112%;max-width:none;object-fit:cover;transition:transform 1s var(--doux)}
+.rayon:first-child{grid-column:1/-1;aspect-ratio:16/11}
+.rayon .leg{position:absolute;left:0;bottom:0;display:flex;align-items:center;gap:14px;padding:12px 18px 10px 16px;background:var(--blanc);font-size:clamp(17px,1.9vw,24px);font-weight:600;font-stretch:112%;letter-spacing:-.01em}
+.rayon svg{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round;transition:transform .45s var(--doux)}
+@media (hover:hover){.rayon:hover img{transform:scale(1.04)}.rayon:hover svg{transform:translateX(5px)}}
+@media (min-width:860px){.rayons .bloc{grid-template-columns:2fr 1fr 1fr;gap:14px}.rayon,.rayon:first-child{grid-column:auto;aspect-ratio:auto;height:400px}}
+</style>
+<section class="rayons" id="rayons" aria-label="Les rayons">
+  <div class="bloc">
+    <button type="button" class="rayon" data-rayon="baskets"><img src="produits/adidas-originals.jpg" alt="" style="object-position:50% 58%"><span class="leg">Baskets<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></button>
+    <button type="button" class="rayon" data-rayon="doudounes"><img src="produits/doudoune-lacoste-s1.jpg" alt=""><span class="leg">Doudounes<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></button>
+    <button type="button" class="rayon" data-rayon="pantalons"><img src="produits/cargo.jpg" alt=""><span class="leg">Pantalons<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></button>
+  </div>
+</section>
+
+<style>
+.arrivages{padding-block:clamp(56px,7vw,96px)}
+.filtres{display:flex;align-items:center;gap:8px;overflow-x:auto;margin:20px -20px 0;padding:2px 20px 14px;scrollbar-width:none}
+.filtres::-webkit-scrollbar{display:none}
+.filtres i{flex:none;width:1px;height:24px;margin-inline:6px;background:var(--filet)}
+.puce{flex:none;min-height:40px;padding:0 17px;border-radius:999px;border:1px solid #BDBDBE;background:var(--blanc);color:var(--noir);font:500 14px/1 var(--police);cursor:pointer;transition:background-color .25s,color .25s,border-color .25s}
+.puce:hover{border-color:var(--noir)}
+.puce[aria-pressed="true"]{background:var(--noir);border-color:var(--noir);color:var(--blanc)}
+.etat{display:flex;flex-wrap:wrap;align-items:center;gap:6px 14px;min-height:30px;font-size:14px;color:var(--second)}
+.etat button{background:none;border:0;padding:4px 0;font:inherit;color:var(--noir);text-decoration:underline;text-underline-offset:3px;cursor:pointer}
+.grille{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:34px 10px;margin-top:8px}
+.article{display:flex;flex-direction:column;min-width:0}
+.article[hidden]{display:none}
+.article.arrive{animation:arrive .5s var(--doux) both;animation-delay:calc(var(--n,0)*45ms)}
+@keyframes arrive{from{opacity:0;transform:translateY(12px)}}
+.tuile{position:relative;aspect-ratio:4/5;margin-bottom:12px;overflow:hidden;background:radial-gradient(ellipse 36% 4.5% at 50% 74%,rgba(0,0,0,.1),transparent 72%),radial-gradient(120% 85% at 50% 32%,#FBFBFA 0%,#F3F3F2 58%,#E9E8E6 100%)}
+.tuile{transition:transform .5s var(--doux)}
+.tuile.suit{transition-duration:.12s}
+.tuile img{width:100%;height:100%;object-fit:cover;transition:transform .9s var(--doux)}
+@media (hover:hover){.article:hover .tuile img{transform:scale(1.04)}}
+.article .prix s{margin-left:6px;font-weight:400;color:var(--second)}
+.article .etiq.etiq-neutre{color:var(--second);font-weight:400}
+.tuile .attente{position:absolute;left:8px;right:8px;bottom:12px;text-align:center;font-size:12px;color:var(--second)}
+.voir{display:block;width:100%;height:100%;padding:0;border:0;background:none;cursor:zoom-in}
+.voir:focus-visible{outline-offset:-4px}
+.voir .nb{position:absolute;right:10px;top:10px;padding:4px 10px;border-radius:999px;background:var(--blanc);color:var(--noir);font:500 12px/1.4 var(--police)}
+.prix small{display:block;font-size:13px;font-weight:400;color:var(--second)}
+.tuile .rapide{display:none;position:absolute;left:12px;right:12px;bottom:12px;min-height:42px;font-size:14px;opacity:0;transform:translateY(10px);transition:opacity .3s,transform .4s var(--doux),background-color .25s}
+.article .etiq{font-size:14px;font-weight:500;color:var(--rouge)}
+.article h3{margin-top:2px;font-size:16px;line-height:1.3}
+.article .detail{font-size:15px;line-height:1.4;color:var(--second)}
+.article .prix{margin-top:8px;font-size:16px;font-weight:500;color:var(--noir)}
+.article .lien{align-self:flex-start;margin-top:auto;padding:10px 0 0;background:none;border:0;font:500 15px/1.3 var(--police);color:var(--noir);text-decoration:underline;text-underline-offset:4px;cursor:pointer}
+.vide{padding:28px 0;color:var(--second)}
+@media (min-width:700px){.grille{grid-template-columns:repeat(3,minmax(0,1fr));gap:44px 14px}}
+@media (min-width:1040px){.grille{grid-template-columns:repeat(4,minmax(0,1fr))}}
+@media (hover:hover) and (min-width:860px){.article .lien{display:none}.tuile .rapide{display:inline-flex}.tuile .attente{transition:opacity .3s}.article:hover .rapide,.article:focus-within .rapide{opacity:1;transform:none}.article:hover .attente,.article:focus-within .attente{opacity:0}}
+.arr-note{margin-top:36px;padding-top:18px;border-top:1px solid var(--filet);max-width:none;font-size:14px;color:var(--second)}
+</style>
+<section class="arrivages" id="arrivages" aria-labelledby="t-arrivages">
+  <div class="bloc">
+    <h2 class="t2" id="t-arrivages">En ce moment au magasin</h2>
+    <div class="filtres marques" role="group" aria-label="Filtrer les articles">
+      <button type="button" class="puce" data-rayon="tout" aria-pressed="true">Tout</button>
+      <button type="button" class="puce" data-rayon="baskets" aria-pressed="false">Baskets</button>
+      <button type="button" class="puce" data-rayon="doudounes" aria-pressed="false">Doudounes</button>
+      <button type="button" class="puce" data-rayon="pantalons" aria-pressed="false">Pantalons</button>
+      <i aria-hidden="true"></i>
+      <button type="button" class="puce" data-marque="Adidas" aria-pressed="false">Adidas</button>
+      <button type="button" class="puce" data-marque="Puma" aria-pressed="false">Puma</button>
+      <button type="button" class="puce" data-marque="Champion" aria-pressed="false">Champion</button>
+      <button type="button" class="puce" data-marque="Lacoste" aria-pressed="false">Lacoste</button>
+    </div>
+    <p class="etat" aria-live="polite"><span id="arr-compte">8 articles</span><button type="button" id="arr-retirer" hidden>Retirer le filtre</button></p>
+    <div class="grille" id="grille">
+      <article class="article" data-entree style="--i:0" data-rayon="baskets" data-marque="Adidas">
+        <div class="tuile"><button type="button" class="voir" data-photos="adidas-lightmotion" aria-label="Voir les photos : Adidas Lightmotion, noir et blanc, photo du magasin"><img src="produits/adidas-lightmotion-s1.jpg" alt="Adidas Lightmotion, noir et blanc, vue studio" width="960" height="1200" loading="lazy"><span class="nb" aria-hidden="true">5 photos</span></button><button type="button" class="btn rapide" data-article="Adidas Lightmotion (Noir et blanc)">Commander</button></div>
+        <p class="etiq">Promo</p><h3>Adidas Lightmotion</h3><p class="detail">Noir et blanc</p><p class="detail">Pointures 36 à 40</p><p class="prix">8 000 DA <s>12 900 DA</s></p>
+        <button type="button" class="lien" data-article="Adidas Lightmotion (Noir et blanc)">Commander</button>
+      </article>
+      <article class="article" data-entree style="--i:1" data-rayon="baskets" data-marque="Champion">
+        <div class="tuile"><button type="button" class="voir" data-photos="champion" aria-label="Voir les photos : Champion Rebound basse, gris, rose et vert, photo du magasin"><img src="produits/champion-s1.jpg" alt="Champion Rebound basse, gris, rose et vert, vue studio" width="960" height="1200" loading="lazy"><span class="nb" aria-hidden="true">5 photos</span></button><button type="button" class="btn rapide" data-article="Champion Rebound basse (Gris, rose et vert)">Commander</button></div>
+        <p class="etiq">Promo</p><h3>Champion Rebound basse</h3><p class="detail">Gris, rose et vert</p><p class="detail">Pointure 39</p><p class="prix">7 000 DA <s>8 900 DA</s></p>
+        <button type="button" class="lien" data-article="Champion Rebound basse (Gris, rose et vert)">Commander</button>
+      </article>
+      <article class="article" data-entree style="--i:2" data-rayon="baskets" data-marque="Adidas">
+        <div class="tuile"><button type="button" class="voir" data-photos="adidas-running" aria-label="Voir les photos : Adidas running, noir, photo du magasin"><img src="produits/adidas-running-s1.jpg" alt="Adidas running, noir, vue studio" width="960" height="1200" loading="lazy"><span class="nb" aria-hidden="true">5 photos</span></button><button type="button" class="btn rapide" data-article="Adidas running (Noir)">Commander</button></div>
+        <p class="etiq">Promo</p><h3>Adidas running</h3><p class="detail">Noir</p><p class="detail">Pointures 36 à 39</p><p class="prix">8 000 DA <s>11 500 DA</s></p>
+        <button type="button" class="lien" data-article="Adidas running (Noir)">Commander</button>
+      </article>
+      <article class="article" data-entree style="--i:3" data-rayon="baskets" data-marque="Puma">
+        <div class="tuile"><button type="button" class="voir" data-photos="puma-rsx" aria-label="Voir les photos : Puma RS-X, bleu, gris et crème, photo du magasin"><img src="produits/puma-rsx-s1.jpg" alt="Puma RS-X, bleu, gris et crème, vue studio" width="960" height="1200" loading="lazy"><span class="nb" aria-hidden="true">5 photos</span></button><button type="button" class="btn rapide" data-article="Puma RS-X (Bleu, gris et crème)">Commander</button></div>
+        <p class="etiq etiq-neutre">Puma</p><h3>Puma RS-X</h3><p class="detail">Bleu, gris et crème</p><p class="detail">Pointures sur demande</p><p class="prix">14 900 DA <small>prix indicatif, à confirmer</small></p>
+        <button type="button" class="lien" data-article="Puma RS-X (Bleu, gris et crème)">Commander</button>
+      </article>
+      <article class="article" data-entree style="--i:0" data-rayon="baskets" data-marque="Puma">
+        <div class="tuile"><button type="button" class="voir" data-photos="puma-xray" aria-label="Voir les photos : Puma X-Ray, noir intégral, photo du magasin"><img src="produits/puma-xray-s1.jpg" alt="Puma X-Ray, noir intégral, vue studio" width="960" height="1200" loading="lazy"><span class="nb" aria-hidden="true">5 photos</span></button><button type="button" class="btn rapide" data-article="Puma X-Ray (Noir intégral)">Commander</button></div>
+        <p class="etiq etiq-neutre">Puma</p><h3>Puma X-Ray</h3><p class="detail">Noir intégral</p><p class="detail">Pointures sur demande</p><p class="prix">12 900 DA <small>prix indicatif, à confirmer</small></p>
+        <button type="button" class="lien" data-article="Puma X-Ray (Noir intégral)">Commander</button>
+      </article>
+      <article class="article" data-entree style="--i:1" data-rayon="baskets" data-marque="Adidas">
+        <div class="tuile"><button type="button" class="voir" data-photos="adidas-originals" aria-label="Voir les photos : Adidas Originals, beige, noir et ocre, photo du magasin"><img src="produits/adidas-originals-s1.jpg" alt="Adidas Originals, beige, noir et ocre, vue studio" width="960" height="1200" loading="lazy"><span class="nb" aria-hidden="true">5 photos</span></button><button type="button" class="btn rapide" data-article="Adidas Originals (Beige, noir et ocre)">Commander</button></div>
+        <p class="etiq etiq-neutre">Adidas</p><h3>Adidas Originals</h3><p class="detail">Beige, noir et ocre</p><p class="detail">Pointures sur demande</p><p class="prix">15 900 DA <small>prix indicatif, à confirmer</small></p>
+        <button type="button" class="lien" data-article="Adidas Originals (Beige, noir et ocre)">Commander</button>
+      </article>
+      <article class="article" data-entree style="--i:2" data-rayon="doudounes" data-marque="Lacoste">
+        <div class="tuile"><button type="button" class="voir" data-photos="doudoune-lacoste" aria-label="Voir les photos : Doudoune sans manches Lacoste, bleu roi, photo du magasin"><img src="produits/doudoune-lacoste-s1.jpg" alt="Doudoune sans manches Lacoste, bleu roi, vue studio" width="960" height="1200" loading="lazy"><span class="nb" aria-hidden="true">4 photos</span></button><button type="button" class="btn rapide" data-article="Doudoune sans manches Lacoste (Bleu roi)">Commander</button></div>
+        <p class="etiq etiq-neutre">Lacoste</p><h3>Doudoune sans manches Lacoste</h3><p class="detail">Bleu roi</p><p class="detail">Tailles sur demande</p><p class="prix">9 500 DA <small>prix indicatif, à confirmer</small></p>
+        <button type="button" class="lien" data-article="Doudoune sans manches Lacoste (Bleu roi)">Commander</button>
+      </article>
+      <article class="article" data-entree style="--i:3" data-rayon="pantalons" data-marque="Autre">
+        <div class="tuile"><button type="button" class="voir" data-photos="cargo" aria-label="Voir les photos : Pantalon cargo, six coloris, photo du magasin"><img src="produits/cargo.jpg" alt="Pantalon cargo, six coloris, photo du magasin" width="800" height="1000" loading="lazy"><span class="nb" aria-hidden="true">3 photos</span></button><button type="button" class="btn rapide" data-article="Pantalon cargo (Six coloris)">Commander</button></div>
+        <p class="etiq etiq-neutre">Pantalons</p><h3>Pantalon cargo</h3><p class="detail">Six coloris</p><p class="detail">Tailles sur demande</p><p class="prix">2 000 DA</p>
+        <button type="button" class="lien" data-article="Pantalon cargo (Six coloris)">Commander</button>
+      </article>
+    </div>
+    <p class="vide" id="arr-vide" hidden>Aucun article pour ce choix. Demandez la disponibilité au magasin sur WhatsApp.</p>
+    <p class="arr-note">Aussi au magasin : Nike, Under Armour, Asics, Reebok et Crocs. Les vues studio sont retouchées à partir des photos du magasin.</p>
+  </div>
+</section>
+
+<style>
+.commander{background:var(--tuile);padding-block:clamp(56px,7vw,96px)}
+.com-grille{display:grid;gap:36px}
+.etapes{list-style:none;margin:26px 0 0;padding:0}
+.etapes li{display:grid;grid-template-columns:34px 1fr;padding:18px 0;border-top:1px solid #D5D5D4}
+.etapes b{font-size:19px;font-weight:600;line-height:1.3;color:var(--rouge)}
+.etapes h3{font-size:19px;line-height:1.3;font-weight:600}
+.etapes p{margin-top:4px;color:var(--second);max-width:40ch}
+.bon{background:var(--blanc);padding:clamp(22px,3vw,40px)}
+.bon h3{margin-bottom:4px;font-size:22px;line-height:1.2;letter-spacing:-.01em;font-weight:600}
+.bon-form{display:grid;gap:16px;align-content:start}
+.champ{display:grid;gap:6px}
+.champ label,.bon legend{font-size:14px;color:var(--texte)}
+.bon input[type="text"],.bon select{width:100%;height:48px;padding:0 14px;border:1px solid var(--noir);border-radius:0;background:var(--blanc);color:var(--noir);font:400 16px/1.2 var(--police)}
+.bon fieldset{border:0;margin:0;padding:0;min-width:0}
+.bon legend{padding:0;margin-bottom:8px}
+.choix{display:flex;flex-wrap:wrap;gap:8px}
+.choix label{display:flex;align-items:center;gap:8px;min-height:44px;padding:0 18px 0 14px;border:1px solid var(--noir);border-radius:999px;font-size:15px;color:var(--noir);cursor:pointer}
+.choix input{accent-color:var(--rouge);width:16px;height:16px;margin:0}
+.bon-apercu{display:flex;flex-direction:column;gap:18px;border-top:1px solid var(--filet)}
+.bon-apercu h3{margin-bottom:0}
+.bulle{padding:16px 18px;border-radius:2px 18px 18px 18px;background:var(--tuile);color:var(--noir);overflow-wrap:anywhere}
+.bulle.maj{animation:maj .7s var(--doux)}
+@keyframes maj{from{background:#FADCDC}}
+.bon-form{gap:18px}
+.bulle{margin-top:24px}
+.bon-actions{display:flex;flex-wrap:wrap;gap:10px;margin-top:16px}
+.appel{margin-top:20px;font-size:15px;color:var(--second)}
+.appel a{color:var(--noir);white-space:nowrap;text-underline-offset:3px}
+@media (min-width:860px){.com-grille{grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:72px;align-items:start}}
+</style>
+<section class="commander" id="commander" aria-labelledby="t-commander">
+  <div class="bloc com-grille">
+    <div>
+      <h2 class="t2" id="t-commander">Commander sur WhatsApp</h2>
+      <ol class="etapes">
+        <li><b aria-hidden="true">1</b><div><h3>Choisissez votre article</h3><p>Ici, sur Instagram ou sur Facebook.</p></div></li>
+        <li><b aria-hidden="true">2</b><div><h3>Envoyez le message</h3><p>Indiquez votre taille ou pointure et votre wilaya.</p></div></li>
+        <li><b aria-hidden="true">3</b><div><h3>Le magasin vous répond</h3><p>Il confirme la disponibilité, le prix et la livraison.</p></div></li>
+      </ol>
+      <p class="appel">Vous préférez appeler ? <a href="tel:+213778152187">0778 15 21 87</a> ou <a href="tel:+213673052928">0673 05 29 28</a>.</p>
+    </div>
+    <div class="bon">
+      <form class="bon-form" id="bon" novalidate>
+        <h3>Préparer mon message</h3>
+        <div class="champ"><label for="cmd-article">Article</label><input type="text" id="cmd-article" name="article" autocomplete="off" placeholder="Ex. Adidas Lightmotion noir"></div>
+        <div class="champ"><label for="cmd-taille">Taille ou pointure</label><input type="text" id="cmd-taille" name="taille" autocomplete="off" placeholder="Ex. M, ou 42"></div>
+        <fieldset>
+          <legend>Réception</legend>
+          <div class="choix">
+            <label for="rec-livraison"><input type="radio" name="reception" id="rec-livraison" value="livraison" checked>Livraison</label>
+            <label for="rec-retrait"><input type="radio" name="reception" id="rec-retrait" value="retrait">Retrait au magasin</label>
+          </div>
+        </fieldset>
+        <div class="champ" id="champ-wilaya"><label for="cmd-wilaya">Wilaya de livraison</label><select id="cmd-wilaya" name="wilaya"><option value="">Choisir une wilaya</option></select></div>
+      </form>
+      <p class="bulle" id="cmd-message">Bonjour Under Sport Chlef, je souhaite passer une commande.</p>
+      <div class="bon-actions">
+        <a class="btn" id="wa-bon" href="https://wa.me/213778152187?text=Bonjour%20Under%20Sport%20Chlef%2C%20je%20souhaite%20passer%20une%20commande.">Envoyer sur WhatsApp</a>
+        <button type="button" class="btn btn-clair" id="cmd-copier">Copier le message</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<style>
+.magasin{display:grid;background:var(--noir);color:var(--blanc)}
+.magasin figure{overflow:hidden;min-height:260px}
+.magasin figure img{width:100%;height:100%;object-fit:cover;object-position:left 20%}
+.mag-texte{padding:44px 20px 48px}
+.magasin h2{color:var(--blanc)}
+.magasin dl{margin:26px 0 0}
+.magasin dl div{display:grid;grid-template-columns:104px 1fr;gap:12px;padding:16px 0;border-top:1px solid #3B3C3F}
+.magasin dt{color:var(--sur-noir)}
+.magasin dd{margin:0}
+.magasin dd a{text-underline-offset:4px;text-decoration-thickness:1px;white-space:nowrap}
+.pied{background:var(--noir);color:var(--sur-noir);font-size:14px;border-top:1px solid #3B3C3F}
+.pied .bloc{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px 32px;padding-block:22px}
+.pied img{height:46px;width:auto;margin-left:-8px}
+.barre{position:fixed;left:0;right:0;bottom:0;z-index:15;padding:10px 16px;background:var(--blanc);border-top:1px solid var(--filet);transition:transform .45s var(--doux)}
+.barre.cachee{transform:translateY(110%)}
+.barre .btn{width:100%}
+body{padding-bottom:70px}
+@media (min-width:860px){.barre{display:none}body{padding-bottom:0}.magasin{grid-template-columns:1fr 1fr}.magasin figure{position:relative}.magasin figure img{position:absolute;inset:0}.mag-texte{padding:80px max(20px,calc((100vw - 1280px)/2)) 80px 64px}}
+</style>
+<section class="magasin" id="magasin" aria-labelledby="t-magasin">
+  <figure><img src="facade.jpg" alt="L'enseigne du magasin Under Sport à Chlef, en grandes lettres claires sur une façade gris ardoise" width="1395" height="1086" loading="lazy"></figure>
+  <div class="mag-texte">
+    <h2 class="t2" id="t-magasin">Passez nous voir à Chlef</h2>
+    <dl>
+      <div><dt>Adresse</dt><dd>Chlef City, Rwiss, en face de l'arrêt Kyosk</dd></div>
+      <div><dt>Téléphone</dt><dd><a href="tel:+213778152187">0778 15 21 87</a><br><a href="tel:+213673052928">0673 05 29 28</a></dd></div>
+      <div><dt>WhatsApp</dt><dd><a href="https://wa.me/213778152187">0778 15 21 87</a></dd></div>
+      <div><dt>Réseaux</dt><dd><a href="https://www.facebook.com/p/Under-Sport-Chlef-02-61555297542031/">Facebook</a>, 30 K abonnés<br><a href="https://www.instagram.com/under_sport_chlef/">Instagram</a>, 19 K abonnés</dd></div>
+    </dl>
+  </div>
+</section>
+<footer class="pied">
+  <div class="bloc"><img src="logo.png" alt="Under Sport Chlef" width="405" height="175"><p>Livraison dans les 58 wilayas</p></div>
+</footer>
+<style>
+.fiche-art{width:min(980px,100% - 32px);max-height:calc(100% - 32px);padding:0;border:0;background:var(--blanc);color:var(--texte);overflow:auto}
+.fiche-art::backdrop{background:rgba(0,0,0,.6)}
+.fiche-art[open]{animation:arrive .4s var(--doux)}
+html.vt .fiche-art[open]{animation:none}
+::view-transition-group(photo-article){animation-duration:.6s;animation-timing-function:cubic-bezier(.16,1,.3,1)}
+::view-transition-old(root),::view-transition-new(root){animation-duration:.35s}
+.fa-grille{display:grid}
+.fa-photos{position:relative;min-width:0;background:var(--tuile)}
+.fa-piste{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none}
+.fa-piste::-webkit-scrollbar{display:none}
+.fa-piste img{flex:0 0 100%;min-width:0;width:100%;aspect-ratio:4/5;max-height:54vh;object-fit:cover;scroll-snap-align:start}
+.fa-fl{position:absolute;top:50%;margin-top:-22px;width:44px;height:44px;display:grid;place-items:center;border:0;border-radius:50%;background:var(--blanc);color:var(--noir);cursor:pointer}
+.fa-fl:disabled{opacity:.35;cursor:default}
+.fa-fl svg,.fa-x svg{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
+#fa-prec{left:12px}#fa-suiv{right:12px}
+.fa-min{display:flex;gap:8px;margin-top:4px}
+.fa-min button{width:60px;padding:0;border:0;border-bottom:2px solid transparent;background:none;cursor:pointer}
+.fa-min button[aria-current="true"]{border-color:var(--rouge)}
+.fa-min img{width:100%;aspect-ratio:4/5;object-fit:cover;margin-bottom:4px}
+.fa-info{display:flex;flex-direction:column;gap:12px;padding:20px 22px 24px}
+.fa-info h2{padding-right:44px;font-size:26px;line-height:1.15;letter-spacing:-.02em}
+.fa-info .prix{font-size:20px;font-weight:500;color:var(--noir)}
+.fa-info .prix s{margin-left:8px;font-size:16px;font-weight:400;color:var(--second)}
+.fa-x{position:absolute;right:12px;top:12px;z-index:2;width:44px;height:44px;display:grid;place-items:center;border:0;border-radius:50%;background:var(--blanc);color:var(--noir);cursor:pointer}
+@media (min-width:760px){.fa-grille{grid-template-columns:minmax(0,1.1fr) minmax(0,1fr)}.fa-piste img{max-height:none}.fa-info{padding:64px 36px 36px}.fa-info h2{padding-right:0;font-size:32px}}
+</style>
+<dialog class="fiche-art" id="fiche-art" aria-labelledby="fa-nom">
+  <button type="button" class="fa-x" id="fa-x" aria-label="Fermer"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
+  <div class="fa-grille">
+    <div class="fa-photos">
+      <div class="fa-piste" id="fa-piste" tabindex="0" aria-label="Photos de l'article"></div>
+      <button type="button" class="fa-fl" id="fa-prec" aria-label="Photo précédente"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button>
+      <button type="button" class="fa-fl" id="fa-suiv" aria-label="Photo suivante"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button>
+    </div>
+    <div class="fa-info">
+      <h2 id="fa-nom"></h2>
+      <div id="fa-detail"></div>
+      <p class="prix" id="fa-prix"></p>
+      <div class="fa-min" id="fa-min"></div>
+      <button type="button" class="btn" id="fa-cmd">Commander</button>
+    </div>
+  </div>
+</dialog>
+<div class="barre cachee" id="barre">
+  <a class="btn" href="https://wa.me/213778152187?text=Bonjour%20Under%20Sport%20Chlef%2C%20je%20souhaite%20passer%20une%20commande.">Commander sur WhatsApp</a>
+</div>
+
+<script>
+(function () {
+  var WHATSAPP = '213778152187';
+  var WILAYAS = ['Adrar','Chlef','Laghouat','Oum El Bouaghi','Batna','Béjaïa','Biskra','Béchar','Blida','Bouira','Tamanrasset','Tébessa','Tlemcen','Tiaret','Tizi Ouzou','Alger','Djelfa','Jijel','Sétif','Saïda','Skikda','Sidi Bel Abbès','Annaba','Guelma','Constantine','Médéa','Mostaganem','M\'Sila','Mascara','Ouargla','Oran','El Bayadh','Illizi','Bordj Bou Arréridj','Boumerdès','El Tarf','Tindouf','Tissemsilt','El Oued','Khenchela','Souk Ahras','Tipaza','Mila','Aïn Defla','Naâma','Aïn Témouchent','Ghardaïa','Relizane','Timimoun','Bordj Badji Mokhtar','Ouled Djellal','Béni Abbès','In Salah','In Guezzam','Touggourt','Djanet','El M\'Ghair','El Meniaa'];
+  var code = function (i) { return String(i + 1).padStart(2, '0'); };
+  var $ = function (id) { return document.getElementById(id); };
+  var tous = function (sel) { return [].slice.call(document.querySelectorAll(sel)); };
+  var calme = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  function aller(id) { $(id).scrollIntoView({ behavior: calme ? 'auto' : 'smooth', block: 'start' }); }
+
+  /* Entrées au défilement : ce qui est déjà à l'écran reste en place, le reste se pose en arrivant */
+  if (!calme && 'IntersectionObserver' in window) {
+    var cibles = tous('[data-entree], .filet');
+    cibles.forEach(function (el) { if (el.getBoundingClientRect().top < window.innerHeight) el.classList.add('vu'); });
+    document.documentElement.classList.add('anim');
+    var veille = new IntersectionObserver(function (entrees) {
+      entrees.forEach(function (e) { if (e.isIntersecting) { e.target.classList.add('vu'); veille.unobserve(e.target); } });
+    }, { rootMargin: '0px 0px -8% 0px', threshold: 0.05 });
+    cibles.forEach(function (el) { if (!el.classList.contains('vu')) veille.observe(el); });
+  }
+
+  /* Récit : une scène fixe pilotée par le défilement */
+  var rcListe = $('rc-liste'), rcNoms = [];
+  [1].concat(WILAYAS.map(function (_, i) { return i; }).filter(function (i) { return i !== 1; })).forEach(function (i) {
+    var li = document.createElement('li');
+    li.textContent = WILAYAS[i];
+    if (i === 1) li.className = 'depart';
+    rcListe.appendChild(li); rcNoms.push(li);
+  });
+  if (!calme) (function () {
+    document.documentElement.classList.add('recit-on');
+    var recit = $('recit'), hero = $('accueil'), scene = hero.querySelector('.scene'), texte = hero.querySelector('.hero-texte');
+    var l1 = $('rc-1'), l2 = $('rc-2'), photo = $('rc-photo'), mur = $('rc-58'), nb = $('rc-n');
+    var rayons = tous('.rayon img'), cible = 0, p = -1, actif = false;
+    function part(x, a, b) { return Math.max(0, Math.min(1, (x - a) / (b - a))); }
+    function souple(x) { return x * x * (3 - 2 * x); }
+    function dessiner() {
+      var a = souple(part(p, 0, .34)), sort = souple(part(p, .52, .66)), entre = souple(part(p, .58, .7));
+      var large = window.innerWidth >= 860, depart = large ? 1.9 : 2.1, bas = large ? 44 : 6;
+      var ech = depart - (depart - 1) * a - .45 * sort;
+      photo.style.transform = 'translate(' + (-26 * (1 - a)).toFixed(2) + '%,' + (-50 - 70 * sort + bas * (1 - a)).toFixed(2) + '%) rotate(' + (-12 * (1 - a) + 7 * sort).toFixed(2) + 'deg) scale(' + ech.toFixed(3) + ')';
+      photo.style.opacity = 1 - sort;
+      var o1 = 1 - part(p, .2, .28), o2 = Math.min(part(p, .3, .37), 1 - part(p, .5, .57));
+      l1.style.opacity = o1; l1.style.transform = 'translateY(' + (-50 * (1 - o1)).toFixed(1) + 'px)';
+      l2.style.opacity = o2; l2.style.transform = 'translateY(' + (p < .45 ? 50 * (1 - o2) : -50 * (1 - o2)).toFixed(1) + 'px)';
+      mur.style.opacity = entre; mur.style.transform = 'scale(' + (.9 + .1 * entre).toFixed(3) + ')';
+      var n = Math.round(1 + 57 * part(p, .66, .93));
+      nb.textContent = n;
+      rcNoms.forEach(function (li, i) { li.classList.toggle('lu', i < n); });
+    }
+    function cadre() {
+      var r = recit.getBoundingClientRect(), h = window.innerHeight;
+      cible = part(-r.top, 0, r.height - h);
+      p = p < 0 ? cible : p + (cible - p) * .16;
+      if (Math.abs(cible - p) < .0006) p = cible;
+      if (r.top < h && r.bottom > 0) dessiner();
+      var y = window.scrollY, hh = hero.offsetHeight;
+      if (y < hh) {
+        var k = y / hh;
+        scene.style.transform = 'translateY(' + (k * 90).toFixed(1) + 'px) scale(' + (1 + k * .16).toFixed(3) + ')';
+        texte.style.transform = 'translateY(' + (k * 150).toFixed(1) + 'px)'; texte.style.opacity = (1 - k * 1.15).toFixed(3);
+      }
+      rayons.forEach(function (im) {
+        var q = im.parentNode.getBoundingClientRect();
+        if (q.top < h && q.bottom > 0) im.style.translate = '0 ' + (((q.top + q.height / 2) / h - .5) * -9).toFixed(2) + '%';
+      });
+      if (p !== cible) requestAnimationFrame(cadre); else actif = false;
+    }
+    function reveil() { if (!actif) { actif = true; requestAnimationFrame(cadre); } }
+    window.addEventListener('scroll', reveil, { passive: true });
+    window.addEventListener('resize', reveil);
+    dessiner(); reveil();
+
+    /* Vignettes qui suivent la souris */
+    if (window.matchMedia('(hover:hover) and (pointer:fine)').matches) tous('.tuile').forEach(function (t) {
+      t.addEventListener('pointermove', function (e) {
+        var r = t.getBoundingClientRect(), x = (e.clientX - r.left) / r.width - .5, y = (e.clientY - r.top) / r.height - .5;
+        t.classList.add('suit');
+        t.style.transform = 'perspective(900px) rotateX(' + (-y * 8).toFixed(2) + 'deg) rotateY(' + (x * 10).toFixed(2) + 'deg)';
+      });
+      t.addEventListener('pointerleave', function () { t.classList.remove('suit'); t.style.transform = ''; });
+    });
+  })();
+
+  /* Barre mobile */
+  if ('IntersectionObserver' in window) {
+    new IntersectionObserver(function (entrees) {
+      $('barre').classList.toggle('cachee', entrees[0].isIntersecting);
+    }, { threshold: 0.6 }).observe($('hero-actions'));
+  } else {
+    $('barre').classList.remove('cachee');
+  }
+
+  /* Filtres : un rayon et, au choix, une marque */
+  var etat = { rayon: 'tout', marque: '' };
+  var cartes = tous('.article'), puces = tous('.puce[data-rayon]'), marques = tous('.puce[data-marque]');
+  function filtrer(anime) {
+    var n = 0;
+    cartes.forEach(function (c) {
+      var ok = (etat.rayon === 'tout' || c.dataset.rayon === etat.rayon) && (!etat.marque || c.dataset.marque === etat.marque);
+      c.hidden = !ok;
+      c.classList.remove('arrive');
+      if (ok) {
+        if (anime && !calme) { c.classList.add('vu'); c.style.setProperty('--n', n); void c.offsetWidth; c.classList.add('arrive'); }
+        n++;
+      }
+    });
+    puces.forEach(function (p) { p.setAttribute('aria-pressed', String(p.dataset.rayon === etat.rayon)); });
+    marques.forEach(function (b) { b.setAttribute('aria-pressed', String(b.dataset.marque === etat.marque)); });
+    $('arr-compte').textContent = n + (n > 1 ? ' articles' : ' article') + (etat.marque ? ' ' + etat.marque : '');
+    $('arr-retirer').hidden = !etat.marque;
+    $('arr-retirer').textContent = etat.marque ? 'Retirer le filtre ' + etat.marque : 'Retirer le filtre';
+    $('arr-vide').hidden = n > 0;
+  }
+  puces.forEach(function (p) {
+    p.addEventListener('click', function () { etat.rayon = p.dataset.rayon; filtrer(true); });
+  });
+  marques.forEach(function (b) {
+    b.addEventListener('click', function () {
+      etat.marque = etat.marque === b.dataset.marque ? '' : b.dataset.marque;
+      etat.rayon = 'tout';
+      filtrer(true);
+    });
+  });
+  tous('.rayon').forEach(function (r) {
+    r.addEventListener('click', function () { etat.rayon = r.dataset.rayon; etat.marque = ''; filtrer(true); aller('arrivages'); });
+  });
+  $('arr-retirer').addEventListener('click', function () { etat.marque = ''; filtrer(true); });
+
+  /* Message de commande */
+  var article = $('cmd-article'), taille = $('cmd-taille'), wilaya = $('cmd-wilaya'), bulle = $('cmd-message');
+  WILAYAS.forEach(function (nom, i) {
+    var o = document.createElement('option');
+    o.value = code(i) + ' ' + nom;
+    o.textContent = code(i) + ' ' + nom;
+    wilaya.appendChild(o);
+  });
+  try { var gardee = localStorage.getItem('usc-wilaya'); if (gardee) wilaya.value = gardee; } catch (e) {}
+  function message() {
+    var a = article.value.trim(), t = taille.value.trim();
+    var m = 'Bonjour Under Sport Chlef, ' + (a ? 'je souhaite commander : ' + a + '.' : 'je souhaite passer une commande.');
+    if (t) m += ' Taille ou pointure : ' + t + '.';
+    if ($('rec-retrait').checked) m += ' Je passe le récupérer au magasin.';
+    else if (wilaya.value) m += ' Livraison dans la wilaya ' + wilaya.value + '.';
+    return m;
+  }
+  function majMessage(signale) {
+    var m = message();
+    $('champ-wilaya').hidden = $('rec-retrait').checked;
+    if (signale && bulle.textContent !== m && !calme) { bulle.classList.remove('maj'); void bulle.offsetWidth; bulle.classList.add('maj'); }
+    bulle.textContent = m;
+    $('wa-bon').href = 'https://wa.me/' + WHATSAPP + '?text=' + encodeURIComponent(m);
+  }
+  $('bon').addEventListener('submit', function (e) { e.preventDefault(); });
+  $('bon').addEventListener('input', function () { majMessage(false); });
+  $('bon').addEventListener('change', function () {
+    try { localStorage.setItem('usc-wilaya', wilaya.value); } catch (e) {}
+    majMessage(true);
+  });
+  tous('[data-article]').forEach(function (b) {
+    b.addEventListener('click', function () {
+      article.value = b.dataset.article;
+      majMessage(true);
+      aller('commander');
+      taille.focus({ preventScroll: true });
+    });
+  });
+  var copier = $('cmd-copier');
+  copier.addEventListener('click', function () {
+    var fini = function (texte) {
+      copier.textContent = texte;
+      setTimeout(function () { copier.textContent = 'Copier le message'; }, 2600);
+    };
+    try {
+      navigator.clipboard.writeText(message()).then(function () { fini('Message copié'); }, function () { fini('Copie impossible ici'); });
+    } catch (e) { fini('Copie impossible ici'); }
+  });
+  majMessage(false);
+
+  /* Demande de prix */
+  tous('[data-demande]').forEach(function (a) {
+    a.href = 'https://wa.me/' + WHATSAPP + '?text=' + encodeURIComponent('Bonjour Under Sport Chlef, quel est le prix de cet article : ' + a.dataset.demande + ' ?');
+  });
+
+  /* Fiche article avec galerie : ajouter une photo = une entrée de plus dans PHOTOS */
+  var PHOTOS = {};
+  ['adidas-lightmotion','champion','adidas-running','puma-rsx','puma-xray','adidas-originals'].forEach(function (n) {
+    PHOTOS[n] = [n + '-s1', n + '-s2', n + '-s3', n + '-s4', n];
+  });
+  PHOTOS['doudoune-lacoste'] = ['doudoune-lacoste-s1', 'doudoune-lacoste', 'doudoune-lacoste-2', 'doudoune-lacoste-3'];
+  PHOTOS.cargo = ['cargo', 'cargo-2', 'cargo-3'];
+  var fiche = $('fiche-art'), pistePh = $('fa-piste'), minis = $('fa-min'), rang = 0, total = 0, commande = null;
+  function marquer(i) {
+    rang = i;
+    [].forEach.call(minis.children, function (b, k) { b.setAttribute('aria-current', String(k === i)); });
+    $('fa-prec').disabled = i === 0;
+    $('fa-suiv').disabled = i === total - 1;
+  }
+  function montrer(i) {
+    i = Math.max(0, Math.min(total - 1, i));
+    pistePh.scrollTo({ left: i * pistePh.clientWidth, behavior: calme ? 'auto' : 'smooth' });
+    marquer(i);
+  }
+  /* La vignette grandit jusqu'à la fiche, et y retourne à la fermeture */
+  var ouvert = null;
+  function visible(el) { var r = el.getBoundingClientRect(); return r.width > 0 && r.bottom > 0 && r.top < window.innerHeight; }
+  function passage(de, action, vers) {
+    if (calme || !document.startViewTransition || !de || !visible(de)) { action(); return; }
+    var racine = document.documentElement, but;
+    racine.classList.add('vt');
+    de.style.viewTransitionName = 'photo-article';
+    var t = document.startViewTransition(function () {
+      de.style.viewTransitionName = '';
+      action();
+      but = vers();
+      if (but && visible(but)) but.style.viewTransitionName = 'photo-article';
+    });
+    t.finished.catch(function () {}).then(function () { if (but) but.style.viewTransitionName = ''; racine.classList.remove('vt'); });
+    t.ready.catch(function () {});
+  }
+  function fermer() { passage(pistePh.children[rang], function () { fiche.close(); }, function () { return ouvert; }); }
+  tous('.voir').forEach(function (v) {
+    v.addEventListener('click', function () {
+      ouvert = v.querySelector('img');
+      passage(ouvert, function () {
+      var carte = v.closest('.article'), nom = carte.querySelector('h3').textContent, liste = PHOTOS[v.dataset.photos];
+      total = liste.length;
+      commande = carte.querySelector('.lien');
+      $('fa-nom').textContent = nom;
+      $('fa-detail').textContent = '';
+      [].forEach.call(carte.querySelectorAll('.detail'), function (d) { $('fa-detail').appendChild(d.cloneNode(true)); });
+      $('fa-prix').innerHTML = carte.querySelector('.prix').innerHTML;
+      pistePh.textContent = ''; minis.textContent = '';
+      liste.forEach(function (f, i) {
+        var im = document.createElement('img');
+        im.src = 'produits/' + f + '.jpg'; im.alt = nom + ', photo ' + (i + 1) + ' sur ' + total;
+        pistePh.appendChild(im);
+        var b = document.createElement('button'), mi = document.createElement('img');
+        b.type = 'button'; b.setAttribute('aria-label', 'Voir la photo ' + (i + 1));
+        mi.src = im.src; mi.alt = ''; b.appendChild(mi);
+        b.addEventListener('click', function () { montrer(i); });
+        minis.appendChild(b);
+      });
+      fiche.showModal();
+      pistePh.scrollLeft = 0; marquer(0);
+      }, function () { return pistePh.firstChild; });
+    });
+  });
+
+  /* Basket vedette de l'accueil */
+  var scImg = [].slice.call($('scene-img').querySelectorAll('img')), scBtn = tous('.scene-choix button'), scI = 0, scAuto;
+  function scene(i) {
+    scI = i;
+    scImg.forEach(function (im, k) { im.classList.toggle('actif', k === i); });
+    scBtn.forEach(function (b, k) { b.setAttribute('aria-pressed', String(k === i)); });
+    var carte = document.querySelector('[data-photos="' + scImg[i].dataset.art + '"]').closest('.article');
+    $('scene-nom').textContent = carte.querySelector('h3').textContent;
+    $('scene-prix').innerHTML = carte.querySelector('.prix').innerHTML;
+    $('scene-img').setAttribute('aria-label', "Voir l'article " + $('scene-nom').textContent);
+  }
+  scBtn.forEach(function (b, k) { b.addEventListener('click', function () { clearInterval(scAuto); scene(k); }); });
+  $('scene-img').addEventListener('click', function () { clearInterval(scAuto); document.querySelector('[data-photos="' + scImg[scI].dataset.art + '"]').click(); });
+  scene(0);
+  if (!calme) scAuto = setInterval(function () { if (!document.hidden && !fiche.open) scene((scI + 1) % scImg.length); }, 5000);
+
+  $('fa-prec').addEventListener('click', function () { montrer(rang - 1); });
+  $('fa-suiv').addEventListener('click', function () { montrer(rang + 1); });
+  fiche.addEventListener('keydown', function (e) {
+    if (e.key === 'ArrowRight') { e.preventDefault(); montrer(rang + 1); }
+    if (e.key === 'ArrowLeft') { e.preventDefault(); montrer(rang - 1); }
+  });
+  var finDefil;
+  pistePh.addEventListener('scroll', function () {
+    clearTimeout(finDefil);
+    finDefil = setTimeout(function () { if (pistePh.clientWidth) marquer(Math.round(pistePh.scrollLeft / pistePh.clientWidth)); }, 90);
+  }, { passive: true });
+  $('fa-x').addEventListener('click', fermer);
+  fiche.addEventListener('cancel', function (e) { e.preventDefault(); fermer(); });
+  fiche.addEventListener('click', function (e) { if (e.target === fiche) fermer(); });
+  $('fa-cmd').addEventListener('click', function () { fiche.close(); if (commande) commande.click(); });
+})();
+</script>
+</body>
+</html>
