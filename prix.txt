@@ -11,9 +11,11 @@
 Puma ST Runner (Bleu marine, rouge et blanc) =
 Puma Carina (Blanc) =
 Puma enfant à scratch (Blanc, gris et rose) =
-Puma enfant running (Bleu, orange et vert) =
+Puma enfant running (Bleu, orange et vert) = 8800
 Puma running (Bleu marine) =
 Puma running (Bleu lavande) =
+Puma enfant à scratch (Blanc et gris foncé) =
+Puma enfant running (Noir et blanc) =
 
 # --- Déjà en ligne ---
 Adidas Lightmotion (Noir et blanc) = 8000 / 12900
