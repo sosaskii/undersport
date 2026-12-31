@@ -1,0 +1,26 @@
+# PRIX DU SITE undersport.shop
+#
+# Une ligne par article :   nom = prix en DA
+# Promo :                   nom = nouveau prix / ancien prix     (exemple : 8000 / 12900)
+# Rien après le signe = :   le site garde ce qui est prévu (« Prix sur demande » pour les nouveautés)
+# Ne change pas le nom à gauche du signe =
+#
+# اكتب السومة بعد علامة = ومن بعد اضغط Commit changes. السيت يتبدل بعد دقيقة.
+
+# --- Nouveautés Puma ---
+Puma ST Runner (Bleu marine, rouge et blanc) =
+Puma Carina (Blanc) =
+Puma enfant à scratch (Blanc, gris et rose) =
+Puma enfant running (Bleu, orange et vert) =
+Puma running (Bleu marine) =
+Puma running (Bleu lavande) =
+
+# --- Déjà en ligne ---
+Adidas Lightmotion (Noir et blanc) = 8000 / 12900
+Champion Rebound basse (Gris, rose et vert) = 7000 / 8900
+Adidas running (Noir) = 8000 / 11500
+Puma RS-X (Bleu, gris et crème) =
+Puma X-Ray (Noir intégral) =
+Adidas Originals (Beige, noir et ocre) =
+Doudoune sans manches Lacoste (Bleu roi) =
+Pantalon cargo (Six coloris) = 2000
