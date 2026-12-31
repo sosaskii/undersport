@@ -7,6 +7,41 @@
 #
 # اكتب السومة بعد علامة = ومن بعد اضغط Commit changes. السيت يتبدل بعد دقيقة.
 
+# --- Ajoutés le 31 décembre (photos de la page Facebook) ---
+Adidas Advantage (Blanc et rose) = 6500 / 7900
+Adidas Advantage (Noir) = 6500 / 7900
+Adidas running (Blanc et bleu ciel) = 8000 / 12900
+Adidas running (Noir intégral) = 8000 / 10500
+Champion Rebound basse (Blanc) = 7000 / 8900
+Champion basse (Blanc et rose) = 7000 / 8900
+Champion plateforme (Blanc) = 7000 / 8900
+Champion plateforme (Blanc et argent) = 7000 / 8900
+Puma running (Noir et rose) = 8000
+Adidas running (Noir, bandes blanches) = 8000
+Sweat à capuche STWD (Marron) =
+Veste zippée à capuche Boss (Bleu marine) =
+Veste zippée à capuche Boss (Kaki) =
+Ensemble Nike Tech (Crème, bleu canard et marine) =
+Sweat demi-zip (Blanc) =
+Sweat demi-zip (Noir) =
+Blouson bomber (Rouge) =
+Sweat demi-zip Polo Ralph Lauren (Beige) =
+Polo manches longues England (Bleu roi) =
+Pantalon de survêtement à bandes (Noir, bleu marine et marron) =
+Puma running (Bleu nuit et lilas) =
+Puma running (Gris clair) =
+Adidas Cloudfoam (Blanc cassé et noir) =
+Adidas rétro running (Noir et blanc) =
+Adidas running (Gris clair) =
+Puma basse (Blanc) =
+Puma lifestyle (Noir, gris et blanc) =
+Puma lifestyle (Bleu marine, noir et blanc) =
+Puma lifestyle (Kaki, noir et blanc) =
+Puma rétro (Blanc et bordeaux, semelle gomme) =
+Puma enfant running (Bleu ciel et lilas) =
+Puma enfant running (Gris-bleu et vert menthe) =
+Baskets U.S. Grand Polo (Modèles A et B, plusieurs coloris) =
+
 # --- Nouveautés Puma ---
 Puma ST Runner (Bleu marine, rouge et blanc) =
 Puma Carina (Blanc) =

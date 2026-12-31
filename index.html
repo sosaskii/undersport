@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Under Sport Chlef</title>
 <meta name="claude:search" content="Site vitrine d'un magasin de sport et de baskets à Chlef, en Algérie. On y parcourt les rayons et les articles du magasin en photo avec leurs prix, on prépare un message de commande à envoyer sur WhatsApp et on trouve l'adresse et les téléphones du magasin. Ouverture noire avec une basket en vedette, puis mise en page blanche et épurée avec de fines touches de rouge, dans l'esprit des grands sites de sportswear.">
-<meta name="description" content="Under Sport Chlef : baskets, doudounes et pantalons des grandes marques. Magasin à Chlef, livraison dans les 58 wilayas, commande sur WhatsApp.">
+<meta name="description" content="Under Sport Chlef : baskets, sweats, ensembles, doudounes et pantalons des grandes marques. Magasin à Chlef, livraison dans les 58 wilayas, commande sur WhatsApp.">
 <link rel="canonical" href="https://undersport.shop/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Under Sport Chlef">
@@ -107,7 +107,7 @@ html.anim [data-entree].vu,html.anim .filet.vu{transform:none}
   <div class="bloc">
     <div class="hero-texte">
       <h1 aria-label="Le sport original, livré partout."><span aria-hidden="true"><span class="m"><i>Le sport</i></span> <span class="m"><i>original,</i></span> <span class="m"><i>livré</i></span> <span class="m"><i>partout.</i></span></span></h1>
-      <p class="chapo">Baskets, doudounes et pantalons des grandes marques. Au magasin de Chlef ou livrés dans les 58 wilayas.</p>
+      <p class="chapo">Baskets, sweats, ensembles, doudounes et pantalons des grandes marques. Au magasin de Chlef ou livrés dans les 58 wilayas.</p>
       <div class="hero-actions" id="hero-actions">
         <a class="btn" href="#arrivages">Voir les articles</a>
         <a class="btn btn-clair" href="https://wa.me/213778152187?text=Bonjour%20Under%20Sport%20Chlef%2C%20je%20souhaite%20passer%20une%20commande.">Commander sur WhatsApp</a>
@@ -168,11 +168,13 @@ html.recit-on .carte58 li.lu{opacity:1}
 .rayon .leg{position:absolute;left:0;bottom:0;display:flex;align-items:center;gap:14px;padding:12px 18px 10px 16px;background:var(--blanc);font-size:clamp(17px,1.9vw,24px);font-weight:600;font-stretch:112%;letter-spacing:-.01em}
 .rayon svg{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round;transition:transform .45s var(--doux)}
 @media (hover:hover){.rayon:hover img{transform:scale(1.04)}.rayon:hover svg{transform:translateX(5px)}}
-@media (min-width:860px){.rayons .bloc{grid-template-columns:2fr 1fr 1fr;gap:14px}.rayon,.rayon:first-child{grid-column:auto;aspect-ratio:auto;height:400px}}
+@media (min-width:860px){.rayons .bloc{grid-template-columns:1.6fr 1fr 1fr 1fr 1fr;gap:14px}.rayon,.rayon:first-child{grid-column:auto;aspect-ratio:auto;height:400px}}
 </style>
 <section class="rayons" id="rayons" aria-label="Les rayons">
   <div class="bloc">
     <button type="button" class="rayon" data-rayon="baskets"><img src="produits/adidas-originals.jpg" alt="" style="object-position:50% 58%"><span class="leg">Baskets<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></button>
+    <button type="button" class="rayon" data-rayon="sweats"><img src="produits/sweat-stwd-marron.jpg" alt="" style="object-position:50% 20%"><span class="leg">Sweats<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></button>
+    <button type="button" class="rayon" data-rayon="ensembles"><img src="produits/ensemble-nike-tech.jpg" alt=""><span class="leg">Ensembles<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></button>
     <button type="button" class="rayon" data-rayon="doudounes"><img src="produits/doudoune-lacoste-s1.jpg" alt=""><span class="leg">Doudounes<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></button>
     <button type="button" class="rayon" data-rayon="pantalons"><img src="produits/cargo.jpg" alt=""><span class="leg">Pantalons<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></button>
   </div>
@@ -224,6 +226,8 @@ html.recit-on .carte58 li.lu{opacity:1}
     <div class="filtres marques" role="group" aria-label="Filtrer les articles">
       <button type="button" class="puce" data-rayon="tout" aria-pressed="true">Tout</button>
       <button type="button" class="puce" data-rayon="baskets" aria-pressed="false">Baskets</button>
+      <button type="button" class="puce" data-rayon="sweats" aria-pressed="false">Sweats et vestes</button>
+      <button type="button" class="puce" data-rayon="ensembles" aria-pressed="false">Ensembles</button>
       <button type="button" class="puce" data-rayon="doudounes" aria-pressed="false">Doudounes</button>
       <button type="button" class="puce" data-rayon="pantalons" aria-pressed="false">Pantalons</button>
       <i aria-hidden="true"></i>
@@ -231,9 +235,176 @@ html.recit-on .carte58 li.lu{opacity:1}
       <button type="button" class="puce" data-marque="Puma" aria-pressed="false">Puma</button>
       <button type="button" class="puce" data-marque="Champion" aria-pressed="false">Champion</button>
       <button type="button" class="puce" data-marque="Lacoste" aria-pressed="false">Lacoste</button>
+      <button type="button" class="puce" data-marque="Boss" aria-pressed="false">Boss</button>
+      <button type="button" class="puce" data-marque="Nike" aria-pressed="false">Nike</button>
     </div>
-    <p class="etat" aria-live="polite"><span id="arr-compte">16 articles</span><button type="button" id="arr-retirer" hidden>Retirer le filtre</button></p>
+    <p class="etat" aria-live="polite"><span id="arr-compte">49 articles</span><button type="button" id="arr-retirer" hidden>Retirer le filtre</button></p>
     <div class="grille" id="grille">
+      <article class="article" data-entree style="--i:0" data-rayon="baskets" data-marque="Adidas">
+        <div class="tuile"><button type="button" class="voir" data-photos="adidas-advantage-blanc" aria-label="Voir les photos : Adidas Advantage, blanc et rose, photo du magasin"><img src="produits/adidas-advantage-blanc.jpg" alt="Adidas Advantage, blanc et rose, photo du magasin" width="800" height="1000" loading="lazy"><span class="nb" aria-hidden="true">2 photos</span></button><button type="button" class="btn rapide" data-article="Adidas Advantage (Blanc et rose)">Commander</button></div>
+        <p class="etiq">Promo</p><h3>Adidas Advantage</h3><p class="detail">Blanc et rose</p><p class="detail">Pointure 36</p><p class="prix">6 500 DA <s>7 900 DA</s></p>
+        <button type="button" class="lien" data-article="Adidas Advantage (Blanc et rose)">Commander</button>
+      </article>
+      <article class="article" data-entree style="--i:1" data-rayon="baskets" data-marque="Adidas">
+        <div class="tuile"><button type="button" class="voir" data-photos="adidas-advantage-noir" aria-label="Voir les photos : Adidas Advantage, noir, photo du magasin"><img src="produits/adidas-advantage-noir.jpg" alt="Adidas Advantage, noir, photo du magasin" width="800" height="1000" loading="lazy"></button><button type="button" class="btn rapide" data-article="Adidas Advantage (Noir)">Commander</button></div>
+        <p class="etiq">Promo</p><h3>Adidas Advantage</h3><p class="detail">Noir</p><p class="detail">Pointures 36 à 40</p><p class="prix">6 500 DA <s>7 900 DA</s></p>
+        <button type="button" class="lien" data-article="Adidas Advantage (Noir)">Commander</button>
+      </article>
+      <article class="article" data-entree style="--i:2" data-rayon="baskets" data-marque="Adidas">
+        <div class="tuile"><button type="button" class="voir" data-photos="adidas-running-bleu" aria-label="Voir les photos : Adidas running, blanc et bleu ciel, photo du magasin"><img src="produits/adidas-running-bleu.jpg" alt="Adidas running, blanc et bleu ciel, photo du magasin" width="800" height="1000" loading="lazy"></button><button type="button" class="btn rapide" data-article="Adidas running (Blanc et bleu ciel)">Commander</button></div>
+        <p class="etiq">Promo</p><h3>Adidas running</h3><p class="detail">Blanc et bleu ciel</p><p class="detail">Pointures 36 à 40</p><p class="prix">8 000 DA <s>12 900 DA</s></p>
+        <button type="button" class="lien" data-article="Adidas running (Blanc et bleu ciel)">Commander</button>
+      </article>
+      <article class="article" data-entree style="--i:3" data-rayon="baskets" data-marque="Adidas">
+        <div class="tuile"><button type="button" class="voir" data-photos="adidas-running-noir-integral" aria-label="Voir les photos : Adidas running, noir intégral, photo du magasin"><img src="produits/adidas-running-noir-integral.jpg" alt="Adidas running, noir intégral, photo du magasin" width="800" height="1000" loading="lazy"></button><button type="button" class="btn rapide" data-article="Adidas running (Noir intégral)">Commander</button></div>
+        <p class="etiq">Promo</p><h3>Adidas running</h3><p class="detail">Noir intégral</p><p class="detail">Pointures sur demande</p><p class="prix">8 000 DA <s>10 500 DA</s></p>
+        <button type="button" class="lien" data-article="Adidas running (Noir intégral)">Commander</button>
+      </article>
+      <article class="article" data-entree style="--i:0" data-rayon="baskets" data-marque="Champion">
+        <div class="tuile"><button type="button" class="voir" data-photos="champion-rebound-blanc" aria-label="Voir les photos : Champion Rebound basse, blanc, photo du magasin"><img src="produits/champion-rebound-blanc.jpg" alt="Champion Rebound basse, blanc, photo du magasin" width="800" height="1000" loading="lazy"></button><button type="button" class="btn rapide" data-article="Champion Rebound basse (Blanc)">Commander</button></div>
+        <p class="etiq">Promo</p><h3>Champion Rebound basse</h3><p class="detail">Blanc</p><p class="detail">Pointure 39</p><p class="prix">7 000 DA <s>8 900 DA</s></p>
+        <button type="button" class="lien" data-article="Champion Rebound basse (Blanc)">Commander</button>
+      </article>
+      <article class="article" data-entree style="--i:1" data-rayon="baskets" data-marque="Champion">
+        <div class="tuile"><button type="button" class="voir" data-photos="champion-blanc-rose" aria-label="Voir les photos : Champion basse, blanc et rose, photo du magasin"><img src="produits/champion-blanc-rose.jpg" alt="Champion basse, blanc et rose, photo du magasin" width="800" height="1000" loading="lazy"></button><button type="button" class="btn rapide" data-article="Champion basse (Blanc et rose)">Commander</button></div>
+        <p class="etiq">Promo</p><h3>Champion basse</h3><p class="detail">Blanc et rose</p><p class="detail">Pointures sur demande</p><p class="prix">7 000 DA <s>8 900 DA</s></p>
+        <button type="button" class="lien" data-article="Champion basse (Blanc et rose)">Commander</button>
+      </article>
+      <article class="article" data-entree style="--i:2" data-rayon="baskets" data-marque="Champion">
+        <div class="tuile"><button type="button" class="voir" data-photos="champion-plateforme" aria-label="Voir les photos : Champion plateforme, blanc, photo du magasin"><img src="produits/champion-plateforme.jpg" alt="Champion plateforme, blanc, photo du magasin" width="800" height="1000" loading="lazy"></button><button type="button" class="btn rapide" data-article="Champion plateforme (Blanc)">Commander</button></div>
+        <p class="etiq">Promo</p><h3>Champion plateforme</h3><p class="detail">Blanc</p><p class="detail">Pointures 36 et 39</p><p class="prix">7 000 DA <s>8 900 DA</s></p>
+        <button type="button" class="lien" data-article="Champion plateforme (Blanc)">Commander</button>
+      </article>
+      <article class="article" data-entree style="--i:3" data-rayon="baskets" data-marque="Champion">
+        <div class="tuile"><button type="button" class="voir" data-photos="champion-plateforme-argent" aria-label="Voir les photos : Champion plateforme, blanc et argent, photo du magasin"><img src="produits/champion-plateforme-argent.jpg" alt="Champion plateforme, blanc et argent, photo du magasin" width="800" height="1000" loading="lazy"></button><button type="button" class="btn rapide" data-article="Champion plateforme (Blanc et argent)">Commander</button></div>
+        <p class="etiq">Promo</p><h3>Champion plateforme</h3><p class="detail">Blanc et argent</p><p class="detail">Pointures 36 et 40</p><p class="prix">7 000 DA <s>8 900 DA</s></p>
+        <button type="button" class="lien" data-article="Champion plateforme (Blanc et argent)">Commander</button>
+      </article>
+      <article class="article" data-entree style="--i:0" data-rayon="baskets" data-marque="Puma">
+        <div class="tuile"><button type="button" class="voir" data-photos="puma-noir-rose" aria-label="Voir les photos : Puma running, noir et rose, photo du magasin"><img src="produits/puma-noir-rose.jpg" alt="Puma running, noir et rose, photo du magasin" width="800" height="1000" loading="lazy"></button><button type="button" class="btn rapide" data-article="Puma running (Noir et rose)">Commander</button></div>
+        <p class="etiq etiq-nouveau">Nouveau</p><h3>Puma running</h3><p class="detail">Noir et rose</p><p class="detail">Pointure 38,5</p><p class="prix">8 000 DA</p>
+        <button type="button" class="lien" data-article="Puma running (Noir et rose)">Commander</button>
+      </article>
+      <article class="article" data-entree style="--i:1" data-rayon="baskets" data-marque="Adidas">
+        <div class="tuile"><button type="button" class="voir" data-photos="adidas-running-bandes" aria-label="Voir les photos : Adidas running, noir, bandes blanches, photo du magasin"><img src="produits/adidas-running-bandes.jpg" alt="Adidas running, noir, bandes blanches, photo du magasin" width="800" height="1000" loading="lazy"></button><button type="button" class="btn rapide" data-article="Adidas running (Noir, bandes blanches)">Commander</button></div>
+        <p class="etiq etiq-nouveau">Nouveau</p><h3>Adidas running</h3><p class="detail">Noir, bandes blanches</p><p class="detail">Pointure 36</p><p class="prix">8 000 DA</p>
+        <button type="button" class="lien" data-article="Adidas running (Noir, bandes blanches)">Commander</button>
+      </article>
+      <article class="article" data-entree style="--i:2" data-rayon="sweats" data-marque="Autre">
+        <div class="tuile"><button type="button" class="voir" data-photos="sweat-stwd-marron" aria-label="Voir les photos : Sweat à capuche STWD, marron, photo du magasin"><img src="produits/sweat-stwd-marron.jpg" alt="Sweat à capuche STWD, marron, photo du magasin" width="800" height="1000" loading="lazy"></button><button type="button" class="btn rapide" data-article="Sweat à capuche STWD (Marron)">Commander</button></div>
+        <p class="etiq etiq-nouveau">Nouveau</p><h3>Sweat à capuche STWD</h3><p class="detail">Marron</p><p class="detail">Tailles sur demande</p><p class="prix">Prix sur demande</p>
+        <button type="button" class="lien" data-article="Sweat à capuche STWD (Marron)">Commander</button>
+      </article>
+      <article class="article" data-entree style="--i:3" data-rayon="sweats" data-marque="Boss">
+        <div class="tuile"><button type="button" class="voir" data-photos="veste-boss-marine" aria-label="Voir les photos : Veste zippée à capuche Boss, bleu marine, photo du magasin"><img src="produits/veste-boss-marine.jpg" alt="Veste zippée à capuche Boss, bleu marine, photo du magasin" width="800" height="1000" loading="lazy"><span class="nb" aria-hidden="true">2 photos</span></button><button type="button" class="btn rapide" data-article="Veste zippée à capuche Boss (Bleu marine)">Commander</button></div>
+        <p class="etiq etiq-nouveau">Nouveau</p><h3>Veste zippée à capuche Boss</h3><p class="detail">Bleu marine</p><p class="detail">Tailles sur demande</p><p class="prix">Prix sur demande</p>
+        <button type="button" class="lien" data-article="Veste zippée à capuche Boss (Bleu marine)">Commander</button>
+      </article>
+      <article class="article" data-entree style="--i:0" data-rayon="sweats" data-marque="Boss">
+        <div class="tuile"><button type="button" class="voir" data-photos="veste-boss-kaki" aria-label="Voir les photos : Veste zippée à capuche Boss, kaki, photo du magasin"><img src="produits/veste-boss-kaki.jpg" alt="Veste zippée à capuche Boss, kaki, photo du magasin" width="800" height="1000" loading="lazy"></button><button type="button" class="btn rapide" data-article="Veste zippée à capuche Boss (Kaki)">Commander</button></div>
+        <p class="etiq etiq-nouveau">Nouveau</p><h3>Veste zippée à capuche Boss</h3><p class="detail">Kaki</p><p class="detail">Tailles sur demande</p><p class="prix">Prix sur demande</p>
+        <button type="button" class="lien" data-article="Veste zippée à capuche Boss (Kaki)">Commander</button>
+      </article>
+      <article class="article" data-entree style="--i:1" data-rayon="ensembles" data-marque="Nike">
+        <div class="tuile"><button type="button" class="voir" data-photos="ensemble-nike-tech" aria-label="Voir les photos : Ensemble Nike Tech, crème, bleu canard et marine, photo du magasin"><img src="produits/ensemble-nike-tech.jpg" alt="Ensemble Nike Tech, crème, bleu canard et marine, photo du magasin" width="800" height="1000" loading="lazy"></button><button type="button" class="btn rapide" data-article="Ensemble Nike Tech (Crème, bleu canard et marine)">Commander</button></div>
+        <p class="etiq etiq-nouveau">Nouveau</p><h3>Ensemble Nike Tech</h3><p class="detail">Crème, bleu canard et marine</p><p class="detail">Veste et pantalon · tailles sur demande</p><p class="prix">Prix sur demande</p>
+        <button type="button" class="lien" data-article="Ensemble Nike Tech (Crème, bleu canard et marine)">Commander</button>
+      </article>
+      <article class="article" data-entree style="--i:2" data-rayon="sweats" data-marque="Autre">
+        <div class="tuile"><button type="button" class="voir" data-photos="sweat-demi-zip-blanc" aria-label="Voir les photos : Sweat demi-zip, blanc, photo du magasin"><img src="produits/sweat-demi-zip-blanc.jpg" alt="Sweat demi-zip, blanc, photo du magasin" width="800" height="1000" loading="lazy"></button><button type="button" class="btn rapide" data-article="Sweat demi-zip (Blanc)">Commander</button></div>
+        <p class="etiq etiq-nouveau">Nouveau</p><h3>Sweat demi-zip</h3><p class="detail">Blanc</p><p class="detail">Tailles sur demande</p><p class="prix">Prix sur demande</p>
+        <button type="button" class="lien" data-article="Sweat demi-zip (Blanc)">Commander</button>
+      </article>
+      <article class="article" data-entree style="--i:3" data-rayon="sweats" data-marque="Autre">
+        <div class="tuile"><button type="button" class="voir" data-photos="sweat-demi-zip-noir" aria-label="Voir les photos : Sweat demi-zip, noir, photo du magasin"><img src="produits/sweat-demi-zip-noir.jpg" alt="Sweat demi-zip, noir, photo du magasin" width="800" height="1000" loading="lazy"></button><button type="button" class="btn rapide" data-article="Sweat demi-zip (Noir)">Commander</button></div>
+        <p class="etiq etiq-nouveau">Nouveau</p><h3>Sweat demi-zip</h3><p class="detail">Noir</p><p class="detail">Tailles sur demande</p><p class="prix">Prix sur demande</p>
+        <button type="button" class="lien" data-article="Sweat demi-zip (Noir)">Commander</button>
+      </article>
+      <article class="article" data-entree style="--i:0" data-rayon="sweats" data-marque="Autre">
+        <div class="tuile"><button type="button" class="voir" data-photos="blouson-rouge" aria-label="Voir les photos : Blouson bomber, rouge, photo du magasin"><img src="produits/blouson-rouge.jpg" alt="Blouson bomber, rouge, photo du magasin" width="800" height="1000" loading="lazy"></button><button type="button" class="btn rapide" data-article="Blouson bomber (Rouge)">Commander</button></div>
+        <p class="etiq etiq-nouveau">Nouveau</p><h3>Blouson bomber</h3><p class="detail">Rouge</p><p class="detail">Tailles sur demande</p><p class="prix">Prix sur demande</p>
+        <button type="button" class="lien" data-article="Blouson bomber (Rouge)">Commander</button>
+      </article>
+      <article class="article" data-entree style="--i:1" data-rayon="sweats" data-marque="Autre">
+        <div class="tuile"><button type="button" class="voir" data-photos="sweat-polo-beige" aria-label="Voir les photos : Sweat demi-zip Polo Ralph Lauren, beige, photo du magasin"><img src="produits/sweat-polo-beige.jpg" alt="Sweat demi-zip Polo Ralph Lauren, beige, photo du magasin" width="800" height="1000" loading="lazy"></button><button type="button" class="btn rapide" data-article="Sweat demi-zip Polo Ralph Lauren (Beige)">Commander</button></div>
+        <p class="etiq etiq-nouveau">Nouveau</p><h3>Sweat demi-zip Polo Ralph Lauren</h3><p class="detail">Beige</p><p class="detail">Tailles sur demande</p><p class="prix">Prix sur demande</p>
+        <button type="button" class="lien" data-article="Sweat demi-zip Polo Ralph Lauren (Beige)">Commander</button>
+      </article>
+      <article class="article" data-entree style="--i:2" data-rayon="sweats" data-marque="Autre">
+        <div class="tuile"><button type="button" class="voir" data-photos="polo-england-bleu" aria-label="Voir les photos : Polo manches longues England, bleu roi, photo du magasin"><img src="produits/polo-england-bleu.jpg" alt="Polo manches longues England, bleu roi, photo du magasin" width="800" height="1000" loading="lazy"></button><button type="button" class="btn rapide" data-article="Polo manches longues England (Bleu roi)">Commander</button></div>
+        <p class="etiq etiq-nouveau">Nouveau</p><h3>Polo manches longues England</h3><p class="detail">Bleu roi</p><p class="detail">Tailles sur demande</p><p class="prix">Prix sur demande</p>
+        <button type="button" class="lien" data-article="Polo manches longues England (Bleu roi)">Commander</button>
+      </article>
+      <article class="article" data-entree style="--i:3" data-rayon="pantalons" data-marque="Autre">
+        <div class="tuile"><button type="button" class="voir" data-photos="pantalon-bandes" aria-label="Voir les photos : Pantalon de survêtement à bandes, noir, bleu marine et marron, photo du magasin"><img src="produits/pantalon-bandes.jpg" alt="Pantalon de survêtement à bandes, noir, bleu marine et marron, photo du magasin" width="800" height="1000" loading="lazy"><span class="nb" aria-hidden="true">5 photos</span></button><button type="button" class="btn rapide" data-article="Pantalon de survêtement à bandes (Noir, bleu marine et marron)">Commander</button></div>
+        <p class="etiq etiq-nouveau">Nouveau</p><h3>Pantalon de survêtement à bandes</h3><p class="detail">Noir, bleu marine et marron</p><p class="detail">Tailles sur demande</p><p class="prix">Prix sur demande</p>
+        <button type="button" class="lien" data-article="Pantalon de survêtement à bandes (Noir, bleu marine et marron)">Commander</button>
+      </article>
+      <article class="article" data-entree style="--i:0" data-rayon="baskets" data-marque="Puma">
+        <div class="tuile"><button type="button" class="voir" data-photos="puma-running-nuit" aria-label="Voir les photos : Puma running, bleu nuit et lilas, photo du magasin"><img src="produits/puma-running-nuit.jpg" alt="Puma running, bleu nuit et lilas, photo du magasin" width="800" height="1000" loading="lazy"><span class="nb" aria-hidden="true">2 photos</span></button><button type="button" class="btn rapide" data-article="Puma running (Bleu nuit et lilas)">Commander</button></div>
+        <p class="etiq etiq-nouveau">Nouveau</p><h3>Puma running</h3><p class="detail">Bleu nuit et lilas</p><p class="detail">Pointures sur demande</p><p class="prix">Prix sur demande</p>
+        <button type="button" class="lien" data-article="Puma running (Bleu nuit et lilas)">Commander</button>
+      </article>
+      <article class="article" data-entree style="--i:1" data-rayon="baskets" data-marque="Puma">
+        <div class="tuile"><button type="button" class="voir" data-photos="puma-running-gris" aria-label="Voir les photos : Puma running, gris clair, photo du magasin"><img src="produits/puma-running-gris.jpg" alt="Puma running, gris clair, photo du magasin" width="800" height="1000" loading="lazy"></button><button type="button" class="btn rapide" data-article="Puma running (Gris clair)">Commander</button></div>
+        <p class="etiq etiq-nouveau">Nouveau</p><h3>Puma running</h3><p class="detail">Gris clair</p><p class="detail">Pointures sur demande</p><p class="prix">Prix sur demande</p>
+        <button type="button" class="lien" data-article="Puma running (Gris clair)">Commander</button>
+      </article>
+      <article class="article" data-entree style="--i:2" data-rayon="baskets" data-marque="Adidas">
+        <div class="tuile"><button type="button" class="voir" data-photos="adidas-cloudfoam" aria-label="Voir les photos : Adidas Cloudfoam, blanc cassé et noir, photo du magasin"><img src="produits/adidas-cloudfoam.jpg" alt="Adidas Cloudfoam, blanc cassé et noir, photo du magasin" width="800" height="1000" loading="lazy"></button><button type="button" class="btn rapide" data-article="Adidas Cloudfoam (Blanc cassé et noir)">Commander</button></div>
+        <p class="etiq etiq-nouveau">Nouveau</p><h3>Adidas Cloudfoam</h3><p class="detail">Blanc cassé et noir</p><p class="detail">Pointures sur demande</p><p class="prix">Prix sur demande</p>
+        <button type="button" class="lien" data-article="Adidas Cloudfoam (Blanc cassé et noir)">Commander</button>
+      </article>
+      <article class="article" data-entree style="--i:3" data-rayon="baskets" data-marque="Adidas">
+        <div class="tuile"><button type="button" class="voir" data-photos="adidas-retro-noir" aria-label="Voir les photos : Adidas rétro running, noir et blanc, photo du magasin"><img src="produits/adidas-retro-noir.jpg" alt="Adidas rétro running, noir et blanc, photo du magasin" width="800" height="1000" loading="lazy"></button><button type="button" class="btn rapide" data-article="Adidas rétro running (Noir et blanc)">Commander</button></div>
+        <p class="etiq etiq-nouveau">Nouveau</p><h3>Adidas rétro running</h3><p class="detail">Noir et blanc</p><p class="detail">Pointures sur demande</p><p class="prix">Prix sur demande</p>
+        <button type="button" class="lien" data-article="Adidas rétro running (Noir et blanc)">Commander</button>
+      </article>
+      <article class="article" data-entree style="--i:0" data-rayon="baskets" data-marque="Adidas">
+        <div class="tuile"><button type="button" class="voir" data-photos="adidas-gris" aria-label="Voir les photos : Adidas running, gris clair, photo du magasin"><img src="produits/adidas-gris.jpg" alt="Adidas running, gris clair, photo du magasin" width="800" height="1000" loading="lazy"></button><button type="button" class="btn rapide" data-article="Adidas running (Gris clair)">Commander</button></div>
+        <p class="etiq etiq-nouveau">Nouveau</p><h3>Adidas running</h3><p class="detail">Gris clair</p><p class="detail">Pointures sur demande</p><p class="prix">Prix sur demande</p>
+        <button type="button" class="lien" data-article="Adidas running (Gris clair)">Commander</button>
+      </article>
+      <article class="article" data-entree style="--i:1" data-rayon="baskets" data-marque="Puma">
+        <div class="tuile"><button type="button" class="voir" data-photos="puma-basse-blanche" aria-label="Voir les photos : Puma basse, blanc, photo du magasin"><img src="produits/puma-basse-blanche.jpg" alt="Puma basse, blanc, photo du magasin" width="800" height="1000" loading="lazy"><span class="nb" aria-hidden="true">2 photos</span></button><button type="button" class="btn rapide" data-article="Puma basse (Blanc)">Commander</button></div>
+        <p class="etiq etiq-nouveau">Nouveau</p><h3>Puma basse</h3><p class="detail">Blanc</p><p class="detail">Pointures sur demande</p><p class="prix">Prix sur demande</p>
+        <button type="button" class="lien" data-article="Puma basse (Blanc)">Commander</button>
+      </article>
+      <article class="article" data-entree style="--i:2" data-rayon="baskets" data-marque="Puma">
+        <div class="tuile"><button type="button" class="voir" data-photos="puma-gris-noir" aria-label="Voir les photos : Puma lifestyle, noir, gris et blanc, photo du magasin"><img src="produits/puma-gris-noir.jpg" alt="Puma lifestyle, noir, gris et blanc, photo du magasin" width="800" height="1000" loading="lazy"></button><button type="button" class="btn rapide" data-article="Puma lifestyle (Noir, gris et blanc)">Commander</button></div>
+        <p class="etiq etiq-nouveau">Nouveau</p><h3>Puma lifestyle</h3><p class="detail">Noir, gris et blanc</p><p class="detail">Pointures sur demande</p><p class="prix">Prix sur demande</p>
+        <button type="button" class="lien" data-article="Puma lifestyle (Noir, gris et blanc)">Commander</button>
+      </article>
+      <article class="article" data-entree style="--i:3" data-rayon="baskets" data-marque="Puma">
+        <div class="tuile"><button type="button" class="voir" data-photos="puma-marine-noir" aria-label="Voir les photos : Puma lifestyle, bleu marine, noir et blanc, photo du magasin"><img src="produits/puma-marine-noir.jpg" alt="Puma lifestyle, bleu marine, noir et blanc, photo du magasin" width="800" height="1000" loading="lazy"></button><button type="button" class="btn rapide" data-article="Puma lifestyle (Bleu marine, noir et blanc)">Commander</button></div>
+        <p class="etiq etiq-nouveau">Nouveau</p><h3>Puma lifestyle</h3><p class="detail">Bleu marine, noir et blanc</p><p class="detail">Pointures sur demande</p><p class="prix">Prix sur demande</p>
+        <button type="button" class="lien" data-article="Puma lifestyle (Bleu marine, noir et blanc)">Commander</button>
+      </article>
+      <article class="article" data-entree style="--i:0" data-rayon="baskets" data-marque="Puma">
+        <div class="tuile"><button type="button" class="voir" data-photos="puma-kaki-noir" aria-label="Voir les photos : Puma lifestyle, kaki, noir et blanc, photo du magasin"><img src="produits/puma-kaki-noir.jpg" alt="Puma lifestyle, kaki, noir et blanc, photo du magasin" width="800" height="1000" loading="lazy"></button><button type="button" class="btn rapide" data-article="Puma lifestyle (Kaki, noir et blanc)">Commander</button></div>
+        <p class="etiq etiq-nouveau">Nouveau</p><h3>Puma lifestyle</h3><p class="detail">Kaki, noir et blanc</p><p class="detail">Pointures sur demande</p><p class="prix">Prix sur demande</p>
+        <button type="button" class="lien" data-article="Puma lifestyle (Kaki, noir et blanc)">Commander</button>
+      </article>
+      <article class="article" data-entree style="--i:1" data-rayon="baskets" data-marque="Puma">
+        <div class="tuile"><button type="button" class="voir" data-photos="puma-bordeaux" aria-label="Voir les photos : Puma rétro, blanc et bordeaux, semelle gomme, photo du magasin"><img src="produits/puma-bordeaux.jpg" alt="Puma rétro, blanc et bordeaux, semelle gomme, photo du magasin" width="800" height="1000" loading="lazy"></button><button type="button" class="btn rapide" data-article="Puma rétro (Blanc et bordeaux, semelle gomme)">Commander</button></div>
+        <p class="etiq etiq-nouveau">Nouveau</p><h3>Puma rétro</h3><p class="detail">Blanc et bordeaux, semelle gomme</p><p class="detail">Pointures sur demande</p><p class="prix">Prix sur demande</p>
+        <button type="button" class="lien" data-article="Puma rétro (Blanc et bordeaux, semelle gomme)">Commander</button>
+      </article>
+      <article class="article" data-entree style="--i:2" data-rayon="baskets" data-marque="Puma">
+        <div class="tuile"><button type="button" class="voir" data-photos="puma-enfant-ciel" aria-label="Voir les photos : Puma enfant running, bleu ciel et lilas, photo du magasin"><img src="produits/puma-enfant-ciel.jpg" alt="Puma enfant running, bleu ciel et lilas, photo du magasin" width="800" height="1000" loading="lazy"></button><button type="button" class="btn rapide" data-article="Puma enfant running (Bleu ciel et lilas)">Commander</button></div>
+        <p class="etiq etiq-nouveau">Nouveau</p><h3>Puma enfant running</h3><p class="detail">Bleu ciel et lilas</p><p class="detail">Scratch et lacets élastiques · pointures sur demande</p><p class="prix">Prix sur demande</p>
+        <button type="button" class="lien" data-article="Puma enfant running (Bleu ciel et lilas)">Commander</button>
+      </article>
+      <article class="article" data-entree style="--i:3" data-rayon="baskets" data-marque="Puma">
+        <div class="tuile"><button type="button" class="voir" data-photos="puma-enfant-menthe" aria-label="Voir les photos : Puma enfant running, gris-bleu et vert menthe, photo du magasin"><img src="produits/puma-enfant-menthe.jpg" alt="Puma enfant running, gris-bleu et vert menthe, photo du magasin" width="800" height="1000" loading="lazy"><span class="nb" aria-hidden="true">2 photos</span></button><button type="button" class="btn rapide" data-article="Puma enfant running (Gris-bleu et vert menthe)">Commander</button></div>
+        <p class="etiq etiq-nouveau">Nouveau</p><h3>Puma enfant running</h3><p class="detail">Gris-bleu et vert menthe</p><p class="detail">Scratch · pointures sur demande</p><p class="prix">Prix sur demande</p>
+        <button type="button" class="lien" data-article="Puma enfant running (Gris-bleu et vert menthe)">Commander</button>
+      </article>
+      <article class="article" data-entree style="--i:0" data-rayon="baskets" data-marque="Autre">
+        <div class="tuile"><button type="button" class="voir" data-photos="us-grand-polo" aria-label="Voir les photos : Baskets U.S. Grand Polo, modèles A et B, plusieurs coloris, photo du magasin"><img src="produits/us-grand-polo.jpg" alt="Baskets U.S. Grand Polo, modèles A et B, plusieurs coloris, photo du magasin" width="800" height="1000" loading="lazy"></button><button type="button" class="btn rapide" data-article="Baskets U.S. Grand Polo (Modèles A et B, plusieurs coloris)">Commander</button></div>
+        <p class="etiq etiq-nouveau">Nouveau</p><h3>Baskets U.S. Grand Polo</h3><p class="detail">Modèles A et B, plusieurs coloris</p><p class="detail">Pointures sur demande</p><p class="prix">Prix sur demande</p>
+        <button type="button" class="lien" data-article="Baskets U.S. Grand Polo (Modèles A et B, plusieurs coloris)">Commander</button>
+      </article>
       <article class="article" data-entree style="--i:0" data-rayon="baskets" data-marque="Puma">
         <div class="tuile"><button type="button" class="voir" data-photos="puma-st-runner" aria-label="Voir les photos : Puma ST Runner, bleu marine, rouge et blanc, photo du magasin"><img src="produits/puma-st-runner-s1.jpg" alt="Puma ST Runner, bleu marine, rouge et blanc, vue studio" width="960" height="1200" loading="lazy"><span class="nb" aria-hidden="true">4 photos</span></button><button type="button" class="btn rapide" data-article="Puma ST Runner (Bleu marine, rouge et blanc)">Commander</button></div>
         <p class="etiq etiq-nouveau">Nouveau</p><h3>Puma ST Runner</h3><p class="detail">Bleu marine, rouge et blanc</p><p class="detail">Enfant, à scratch · pointures sur demande</p><p class="prix">Prix sur demande</p>
@@ -663,6 +834,7 @@ html.vt .fiche-art[open]{animation:none}
     PHOTOS[n] = [n + '-s1', n + '-s2', n + '-s3', n];
   });
   PHOTOS['puma-scratch-rose'] = ['puma-scratch-rose-s1', 'puma-scratch-rose-s2', 'puma-scratch-rose-s3', 'puma-scratch-rose', 'puma-scratch-rose-2'];
+  Object.assign(PHOTOS, {"adidas-advantage-blanc": ["adidas-advantage-blanc", "adidas-advantage-blanc-2"], "adidas-advantage-noir": ["adidas-advantage-noir"], "adidas-running-bleu": ["adidas-running-bleu"], "adidas-running-noir-integral": ["adidas-running-noir-integral"], "champion-rebound-blanc": ["champion-rebound-blanc"], "champion-blanc-rose": ["champion-blanc-rose"], "champion-plateforme": ["champion-plateforme"], "champion-plateforme-argent": ["champion-plateforme-argent"], "puma-noir-rose": ["puma-noir-rose"], "adidas-running-bandes": ["adidas-running-bandes"], "sweat-stwd-marron": ["sweat-stwd-marron"], "veste-boss-marine": ["veste-boss-marine", "veste-boss-marine-2"], "veste-boss-kaki": ["veste-boss-kaki"], "ensemble-nike-tech": ["ensemble-nike-tech"], "sweat-demi-zip-blanc": ["sweat-demi-zip-blanc"], "sweat-demi-zip-noir": ["sweat-demi-zip-noir"], "blouson-rouge": ["blouson-rouge"], "sweat-polo-beige": ["sweat-polo-beige"], "polo-england-bleu": ["polo-england-bleu"], "pantalon-bandes": ["pantalon-bandes", "pantalon-bandes-2", "pantalon-bandes-3", "pantalon-bandes-4", "pantalon-bandes-5"], "puma-running-nuit": ["puma-running-nuit", "puma-running-nuit-2"], "puma-running-gris": ["puma-running-gris"], "adidas-cloudfoam": ["adidas-cloudfoam"], "adidas-retro-noir": ["adidas-retro-noir"], "adidas-gris": ["adidas-gris"], "puma-basse-blanche": ["puma-basse-blanche", "puma-basse-blanche-2"], "puma-gris-noir": ["puma-gris-noir"], "puma-marine-noir": ["puma-marine-noir"], "puma-kaki-noir": ["puma-kaki-noir"], "puma-bordeaux": ["puma-bordeaux"], "puma-enfant-ciel": ["puma-enfant-ciel"], "puma-enfant-menthe": ["puma-enfant-menthe", "puma-enfant-menthe-2"], "us-grand-polo": ["us-grand-polo"]});
   var fiche = $('fiche-art'), pistePh = $('fa-piste'), minis = $('fa-min'), rang = 0, total = 0, commande = null;
   function marquer(i) {
     rang = i;
