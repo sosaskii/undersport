@@ -1,4 +1,4 @@
-# PRIX DU SITE undersport.shop
+# PRIX DU SITE undersportchlef.cloud
 #
 # Une ligne par article :   nom = prix en DA
 # Promo :                   nom = nouveau prix / ancien prix     (exemple : 8000 / 12900)
