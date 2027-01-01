@@ -1,0 +1,118 @@
+/* Comptes et fidélité Under Sport Chlef : bouton de l'en-tête, tiroir « Mon compte », rappels dans le panier.
+   Vient après boutique.css et reprend ses tiroirs, ses champs et les couleurs de index.html. */
+.tete-ic.tete-compte{display:flex;align-items:center;justify-content:center;gap:6px;width:auto;min-width:44px;padding:0 10px;border-radius:22px}
+.tete-compte .tc-pts{font:500 14px/1 var(--police);white-space:nowrap}
+.tete-compte .tc-pts[hidden]{display:none}
+.tete-compte .pastille{left:27px;right:auto;top:7px;min-width:10px;width:10px;height:10px;padding:0}
+@media (max-width:519px){.tete-compte .tc-u{display:none}}
+@media (max-width:359px){.tete-compte .tc-pts{display:none}}
+
+.btn:disabled{opacity:.55;cursor:default}
+.cp-corps{padding-top:20px}
+.cp-attente{padding:56px 0;text-align:center;color:var(--second)}
+.cp-lien{padding:8px 0;border:0;background:none;font:400 15px/1.3 var(--police);color:var(--noir);text-align:left;text-decoration:underline;text-underline-offset:3px;cursor:pointer}
+.cp-aide,.cp-note{font-size:13px;line-height:1.4;color:var(--second)}
+.cp-alerte{font-size:14px;line-height:1.4;color:var(--rouge)}
+.cp-ok{font-size:14px;line-height:1.4;color:#1B6E3C}
+.cp-alerte:empty,.cp-ok:empty{display:none}
+
+/* Visiteur : présentation, puis création de compte ou connexion */
+.cp-accroche{padding:20px;background:var(--noir);color:var(--blanc)}
+.cp-sur{font-size:13px;letter-spacing:.06em;text-transform:uppercase;color:var(--sur-noir)}
+.cp-accroche h3{margin-top:4px;font-size:24px;line-height:1.12;font-weight:600;letter-spacing:-.015em;color:var(--blanc)}
+.cp-accroche ul{display:grid;gap:6px;margin:14px 0 0;padding:0;list-style:none;font-size:15px;line-height:1.4}
+.cp-accroche li{position:relative;padding-left:18px}
+.cp-accroche li::before{content:"";position:absolute;left:0;top:.5em;width:8px;height:8px;border-radius:50%;background:var(--rouge)}
+.cp-onglets{display:grid;grid-template-columns:1fr 1fr;margin-top:18px;border-bottom:1px solid var(--filet)}
+.cp-onglets button{min-height:48px;margin-bottom:-1px;padding:0 6px;border:0;border-bottom:2px solid transparent;background:none;font:500 16px/1.2 var(--police);color:var(--second);cursor:pointer}
+.cp-onglets button[aria-selected="true"]{border-bottom-color:var(--rouge);color:var(--noir)}
+.cp-form{display:grid;gap:16px;margin-top:20px}
+.cp-form .champ input,.cp-form .champ select{width:100%;height:48px}
+.cp-form .btn{width:100%}
+.cp-mdp{position:relative}
+.cp-mdp input{padding-right:92px}
+.cp-mdp button{position:absolute;right:2px;top:2px;height:44px;padding:0 12px;border:0;background:none;font:400 14px/1 var(--police);color:var(--second);text-decoration:underline;text-underline-offset:3px;cursor:pointer}
+.cp-oubli{font-size:15px;line-height:1.45}
+.cp-oubli summary{padding:8px 0;color:var(--second);text-decoration:underline;text-underline-offset:3px;list-style:none;cursor:pointer}
+.cp-oubli summary::-webkit-details-marker{display:none}
+.cp-oubli p{margin:4px 0;color:var(--second)}
+
+/* Client connecté : carte des points, puis sections */
+.cp-carte{padding:20px;background:var(--noir);color:var(--blanc)}
+.cp-carte-haut{display:flex;align-items:flex-start;justify-content:space-between;gap:12px;font-size:15px;line-height:1.3;color:var(--sur-noir)}
+.cp-niveau{flex:none;padding:4px 10px;border:1px solid var(--sur-noir);border-radius:999px;font-size:13px;color:var(--blanc)}
+.cp-solde{margin-top:12px;font-size:64px;line-height:1;font-weight:600;font-stretch:118%;letter-spacing:-.03em;color:var(--blanc)}
+.cp-solde small{margin-left:8px;font-size:16px;font-weight:400;font-stretch:100%;letter-spacing:0;color:var(--sur-noir)}
+.cp-barre{height:6px;border-radius:3px;background:var(--filet);overflow:hidden}
+.cp-barre i{display:block;height:100%;border-radius:3px;background:var(--noir)}
+.cp-carte .cp-barre{margin-top:16px;background:#3A3A3A}
+.cp-carte .cp-barre i{background:var(--rouge)}
+.cp-carte p:not(.cp-solde){margin-top:8px;font-size:15px;line-height:1.4}
+.cp-carte .cp-doux{margin-top:2px;color:var(--sur-noir)}
+.cp-info{margin-top:10px;padding:12px 14px;background:var(--tuile);font-size:15px;line-height:1.4;color:var(--noir)}
+.cp-info.fort{background:#FDE8E8;animation:cp-flash 1.2s var(--doux)}
+.cp-info b{font-weight:600}
+@keyframes cp-flash{from{background:#F6A5A5}}
+.cp-section{padding-top:28px}
+.cp-section > h3{font-size:19px;line-height:1.2;font-weight:600}
+.cp-section > p{margin-top:4px;font-size:15px;line-height:1.45;color:var(--second)}
+.cp-section > .cp-alerte{color:var(--rouge)}
+.cp-rec{padding:14px 0;border-bottom:1px solid var(--filet)}
+.cp-rec-haut{display:flex;align-items:baseline;justify-content:space-between;gap:12px}
+.cp-rec-nom{font-size:16px;font-weight:500;color:var(--noir)}
+.cp-rec-cout{flex:none;font-size:15px;color:var(--second)}
+.cp-rec.pret .cp-rec-cout{font-weight:500;color:var(--rouge)}
+.cp-rec-desc{font-size:14px;line-height:1.4;color:var(--second)}
+.cp-rec-bas{display:flex;align-items:center;gap:14px;margin-top:10px}
+.cp-rec-bas .cp-barre{flex:1}
+.cp-reste{flex:none;font-size:14px;color:var(--second)}
+.btn.cp-mini{min-height:40px;padding:0 18px;font-size:15px}
+.btn.cp-large{width:100%;margin-top:12px}
+.cp-bon{display:grid;gap:2px;margin-top:10px;padding:14px;border:1px dashed var(--noir)}
+.cp-bon.passe{border:1px solid var(--filet);color:var(--second)}
+.cp-bon.neuf{animation:cp-flash 1.4s var(--doux)}
+.cp-bon-code{font:600 20px/1.2 var(--police);letter-spacing:.08em;color:var(--noir)}
+.cp-bon.passe .cp-bon-code{color:var(--second);text-decoration:line-through}
+.cp-bon-nom{font-size:15px;color:var(--noir)}
+.cp-bon-etat{font-size:14px;color:var(--second)}
+.cp-niveaux{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin:12px 0;padding:0;list-style:none}
+.cp-niveaux li{padding:10px;border:1px solid var(--filet);font-size:13px;line-height:1.4;color:var(--second)}
+.cp-niveaux b{display:block;font-size:15px;font-weight:600;color:var(--noir)}
+.cp-niveaux li[aria-current="true"]{border-color:var(--noir);box-shadow:inset 0 0 0 1px var(--noir)}
+.cp-code{display:flex;align-items:stretch;gap:10px;margin-top:12px}
+.cp-code strong{flex:1;display:grid;place-items:center;padding:8px 12px;background:var(--tuile);font:600 20px/1.2 var(--police);letter-spacing:.12em;color:var(--noir)}
+
+/* Parties repliées : commandes, historique, règles, profil */
+.cp-plis{margin-top:30px;border-bottom:1px solid var(--filet)}
+.cp-pli{border-top:1px solid var(--filet)}
+.cp-pli summary{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:54px;font-size:16px;font-weight:500;color:var(--noir);list-style:none;cursor:pointer}
+.cp-pli summary::-webkit-details-marker{display:none}
+.cp-pli summary::after{content:"+";font-size:22px;font-weight:400;line-height:1}
+.cp-pli[open] summary::after{content:"−"}
+.cp-pli > div{padding-bottom:20px}
+.cp-cmd{padding:12px 0;border-top:1px solid var(--filet);font-size:15px;line-height:1.4}
+.cp-cmd:first-child{padding-top:0;border-top:0}
+.cp-cmd-haut{display:flex;align-items:baseline;justify-content:space-between;gap:12px;font-weight:500;color:var(--noir)}
+.cp-etat{flex:none;padding:2px 9px;border-radius:999px;background:var(--tuile);font-size:13px;font-weight:400;color:var(--texte)}
+.cp-etat.ok{background:var(--noir);color:var(--blanc)}
+.cp-cmd ul{margin:6px 0 0;padding:0;list-style:none;font-size:14px;color:var(--second)}
+.cp-cmd p{margin-top:4px;font-size:14px;color:var(--second)}
+.cp-mvt{display:grid;grid-template-columns:58px minmax(0,1fr) auto;gap:10px;padding:9px 0;border-top:1px solid var(--filet);font-size:14px;line-height:1.35}
+.cp-mvt:first-child{border-top:0;padding-top:0}
+.cp-mvt b{font-weight:600;color:var(--noir)}
+.cp-mvt b.moins{font-weight:500;color:var(--second)}
+.cp-mvt time{color:var(--second);white-space:nowrap}
+.cp-regles{display:grid;gap:8px;margin:0;padding-left:18px;font-size:15px;line-height:1.45}
+.cp-pli .cp-form:first-of-type{margin-top:12px}
+.cp-pli .cp-form + .cp-form{margin-top:26px;padding-top:22px;border-top:1px solid var(--filet)}
+.cp-sortir{display:block;margin-top:22px;color:var(--second)}
+
+/* Dans le panier */
+.pn-fid{margin-top:18px;padding:12px 14px;background:var(--tuile);font-size:15px;line-height:1.4;color:var(--noir)}
+.pn-bon-note{margin-top:6px;font-size:13px;line-height:1.4;color:var(--second)}
+
+/* Annonce en bas de page : nouveaux points, parrainage */
+.usc-toast{position:fixed;z-index:30;left:12px;right:12px;bottom:calc(84px + env(safe-area-inset-bottom));display:flex;align-items:center;gap:12px;max-width:420px;margin-inline:auto;padding:14px 16px;border:0;border-radius:14px;background:var(--noir);color:var(--blanc);font:500 15px/1.35 var(--police);text-align:left;box-shadow:0 10px 30px rgba(0,0,0,.3);cursor:pointer;animation:usc-toast .5s var(--doux)}
+.usc-toast::before{content:"";flex:none;width:10px;height:10px;border-radius:50%;background:var(--rouge)}
+@keyframes usc-toast{from{transform:translateY(24px);opacity:0}}
+@media (min-width:860px){.usc-toast{left:auto;right:24px;bottom:24px;margin:0}}

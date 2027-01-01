@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Gestion du magasin · Under Sport Chlef</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@100..125,400..700&display=swap" rel="stylesheet">
+<style>
+/* Page du magasin : même noir, blanc et rouge que le site, en plus sobre. Pensée pour le téléphone du gérant. */
+:root{--noir:#000;--blanc:#fff;--rouge:#E11213;--texte:#1F1F1F;--second:#5E5C5A;--filet:#E3E2E0;--tuile:#F5F5F4;--sur-noir:#B9B7B4;--police:"Archivo","Helvetica Neue",Helvetica,Arial,sans-serif;color-scheme:light}
+*,*::before,*::after{box-sizing:border-box}
+body{margin:0;background:var(--tuile);color:var(--texte);font:400 16px/1.5 var(--police);-webkit-text-size-adjust:100%;-webkit-font-smoothing:antialiased}
+h1,h2,h3,p,ul{margin:0}
+h1,h2,h3{color:var(--noir);font-weight:600}
+h1{font-size:26px;line-height:1.15;letter-spacing:-.015em}
+h2{font-size:20px;line-height:1.2}
+h3{font-size:17px;line-height:1.25}
+a{color:inherit;text-underline-offset:3px}
+:focus-visible{outline:2px solid var(--rouge);outline-offset:3px}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 24px;border-radius:999px;border:1px solid var(--noir);background:var(--noir);color:var(--blanc);font:500 16px/1.2 var(--police);text-align:center;text-decoration:none;cursor:pointer}
+.btn-clair{background:transparent;color:var(--noir)}
+.btn:disabled{opacity:.55;cursor:default}
+input,select{width:100%;height:48px;padding:0 12px;border:1px solid var(--noir);border-radius:0;background:var(--blanc);color:var(--noir);font:400 16px/1.2 var(--police)}
+.g-tete{position:sticky;top:0;z-index:5;display:flex;align-items:center;gap:14px;height:60px;padding:0 16px;background:var(--noir);color:var(--blanc)}
+.g-tete img{display:block;height:42px;width:auto;margin-left:-6px}
+.g-tete span{font-size:15px;color:var(--sur-noir)}
+.g-tete button{margin-left:auto;min-height:44px;padding:0 4px;border:0;background:none;color:var(--blanc);font:400 15px/1 var(--police);text-decoration:underline;text-underline-offset:3px;cursor:pointer}
+.g-tete button[hidden]{display:none}
+.g-page{width:min(720px,100% - 32px);margin:0 auto;padding:20px 0 72px}
+.g-attente{padding:48px 0;text-align:center;color:var(--second)}
+.g-bloc,.g-carte{padding:20px;background:var(--blanc)}
+#g-panneau{display:grid;gap:12px}
+.g-bloc > p{margin-top:6px;color:var(--second)}
+.g-form{display:grid;gap:14px;margin-top:16px}
+.g-champ{display:grid;gap:6px}
+.g-champ label{font-size:14px}
+.g-aide{font-size:13px;line-height:1.4;color:var(--second)}
+.g-alerte{font-size:14px;line-height:1.4;color:var(--rouge)}
+.g-ok{padding:12px 14px;background:#E9F5EE;font-size:15px;line-height:1.4;color:#14532D}
+.g-note{padding:12px 14px;background:var(--blanc);font-size:15px;line-height:1.4;color:var(--second)}
+.g-alerte:empty,.g-ok:empty{display:none}
+.g-onglets{display:flex;gap:8px;margin:0 -16px 16px;padding:0 16px 4px;overflow-x:auto;scrollbar-width:none}
+.g-onglets::-webkit-scrollbar{display:none}
+.g-onglets button{flex:none;min-height:44px;padding:0 16px;border:1px solid var(--noir);border-radius:999px;background:var(--blanc);color:var(--noir);font:500 15px/1 var(--police);cursor:pointer}
+.g-onglets button[aria-selected="true"]{background:var(--noir);color:var(--blanc)}
+.g-haut{display:flex;align-items:center;justify-content:space-between;gap:12px}
+.g-lien{min-height:44px;padding:0;border:0;background:none;font:400 15px/1.3 var(--police);color:var(--noir);text-decoration:underline;text-underline-offset:3px;cursor:pointer}
+.g-carte-haut{display:flex;align-items:baseline;justify-content:space-between;gap:12px}
+.g-carte-haut span{flex:none;font-size:14px;color:var(--second)}
+.g-client{margin-top:6px;font-size:15px}
+.g-client b{font-weight:600;color:var(--noir)}
+.g-carte ul{margin:10px 0 0;padding:0;list-style:none;font-size:15px;line-height:1.45;color:var(--noir)}
+.g-carte > p{margin-top:8px;font-size:15px}
+.g-carte .g-bon{padding:8px 12px;border:1px dashed var(--noir);color:var(--noir)}
+.g-carte .g-champ{margin-top:14px}
+.g-actions{display:flex;flex-wrap:wrap;gap:10px;margin-top:14px}
+.g-actions .btn{flex:1 1 190px}
+.g-vide{padding:36px 20px;background:var(--blanc);text-align:center;color:var(--second)}
+.g-chiffres{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin-top:14px}
+.g-chiffres div{padding:12px;background:var(--tuile);font-size:13px;line-height:1.35;color:var(--second)}
+.g-chiffres b{display:block;font-size:20px;line-height:1.2;font-weight:600;color:var(--noir)}
+.g-bloc h3{margin-top:22px}
+.g-liste{margin-top:8px;border-top:1px solid var(--filet)}
+.g-liste div{display:flex;justify-content:space-between;gap:12px;padding:9px 0;border-bottom:1px solid var(--filet);font-size:14px;line-height:1.4}
+.g-liste span:last-child{flex:none;color:var(--second)}
+.g-mdp{margin-top:12px;padding:14px;background:var(--noir);font-size:15px;line-height:1.4;color:var(--blanc)}
+.g-mdp b{display:block;margin:4px 0;font:600 26px/1.2 ui-monospace,Menlo,Consolas,monospace;letter-spacing:.06em;overflow-wrap:anywhere}
+.g-plus{background:var(--blanc)}
+.g-plus summary{padding:16px 20px;font-weight:500;color:var(--noir);cursor:pointer}
+.g-plus > div{padding:0 20px 18px}
+</style>
+</head>
+<body>
+<header class="g-tete">
+  <a href="./" aria-label="Retour au site Under Sport Chlef"><img src="logo.png" alt="Under Sport Chlef" width="405" height="175"></a>
+  <span>Gestion du magasin</span>
+  <button type="button" id="g-sortir" hidden>Déconnexion</button>
+</header>
+<main class="g-page" id="g-page"><p class="g-attente">Chargement…</p></main>
+<script>
+(function () {
+  var q = new URLSearchParams(location.search), etat = q.get('etat') || 'gerant';
+  window.FAUX = { connecte: etat !== 'invite', admin: etat === 'gerant' };
+  if (!window.FAUX.connecte) { try { localStorage.removeItem('usc-session'); } catch (e) {} }
+  window.addEventListener('load', function () {
+    setTimeout(function () {
+      var o = q.get('onglet'), b = o && document.querySelector('[data-o="' + o + '"]');
+      if (b) b.click();
+      if (o === 'client') { document.getElementById('g-c-tel').value = '0555123456'; document.querySelector('#g-chercher [type="submit"]').click(); }
+    }, 600);
+  });
+})();
+</script>
+<script>
+/* Faux Supabase pour les essais et les pages d'aperçu : tout reste en mémoire, rien ne part sur le réseau.
+   Options dans window.FAUX : { connecte, admin, neuf } ; l'état est visible dans window.FAUX_ETAT. */
+(function (w) {
+  'use strict';
+  var opt = w.FAUX || {};
+  var REGLES = {
+    da_par_point: 100, bienvenue: 20, retour: 15, retour_jours: 45, parrain: 40, filleul: 20,
+    niveaux: [{ nom: 'Bronze', seuil: 0, mult: 1 }, { nom: 'Argent', seuil: 20000, mult: 1.2 }, { nom: 'Or', seuil: 60000, mult: 1.4 }]
+  };
+  var RECS = [
+    { id: 1, nom: 'Bon de 250 DA', description: 'À déduire de votre prochain achat.', cout: 100, type: 'bon' },
+    { id: 2, nom: 'Bon de 500 DA', description: 'À déduire de votre prochain achat.', cout: 200, type: 'bon' },
+    { id: 3, nom: 'Livraison offerte', description: "Jusqu'à 600 DA de frais de livraison offerts.", cout: 240, type: 'livraison' },
+    { id: 4, nom: 'Petit cadeau', description: 'Un accessoire offert par le magasin avec votre commande.', cout: 300, type: 'cadeau' },
+    { id: 5, nom: 'Remise de 10 %', description: "Sur un article, jusqu'à 1 500 DA de remise.", cout: 600, type: 'remise' }
+  ];
+  function il_y_a(jours) { return new Date(Date.now() - jours * 864e5).toISOString(); }
+  function niveau(achats) {
+    var n = REGLES.niveaux, i, c = n[0], s = null;
+    for (i = 0; i < n.length; i++) { if (n[i].seuil <= achats) c = n[i]; else if (!s) s = n[i]; }
+    return { nom: c.nom, mult: c.mult, seuil: c.seuil, suivant: s };
+  }
+  function compteNeuf(nom, tel) {
+    return {
+      profil: { nom: nom, telephone: tel, wilaya: null, role: 'client', code_parrain: 'NEUF42', cree_le: il_y_a(0) },
+      solde: 0, achats_12m: 0, niveau: niveau(0), nb_achats: 0, dernier_achat: null, filleuls: 0, nouveaux: 0,
+      bons: [], commandes: [], mouvements: [], regles: REGLES, recompenses: RECS, panier: []
+    };
+  }
+  function compteHabitue() {
+    return {
+      profil: { nom: 'Karim Benali', telephone: '0555123456', wilaya: '02 Chlef', role: 'client', code_parrain: 'K7M2QX', cree_le: il_y_a(80) },
+      solde: 340, achats_12m: 26000, niveau: niveau(26000), nb_achats: 2, dernier_achat: il_y_a(10), filleuls: 1, nouveaux: 85,
+      bons: [{ id: 11, code: 'US-K7M2Q', libelle: 'Bon de 250 DA', cout: 100, statut: 'disponible', cree_le: il_y_a(3), en_commande: false }],
+      commandes: [
+        { id: 14, statut: 'envoyee', articles: [{ id: 'Adidas Advantage (Noir)', nom: 'Adidas Advantage (Noir)', taille: '38', qte: 2, prix: 6500 }], total_estime: 13000, a_confirmer: 0, montant: null, points: 0, origine: 'site', bon_id: null, cree_le: il_y_a(1) },
+        { id: 12, statut: 'confirmee', articles: [{ id: 'Puma RS-X (Bleu, gris et crème)', nom: 'Puma RS-X (Bleu, gris et crème)', taille: '42', qte: 1, prix: 14900 }], total_estime: 14900, a_confirmer: 0, montant: 14900, points: 85, origine: 'site', bon_id: null, cree_le: il_y_a(10) },
+        { id: 9, statut: 'confirmee', articles: [], total_estime: 11100, a_confirmer: 0, montant: 11100, points: 131, origine: 'magasin', bon_id: null, cree_le: il_y_a(40) }
+      ],
+      mouvements: [
+        { points: 70, motif: 'achat', libelle: 'Achat confirmé par le magasin', cree_le: il_y_a(10), vu: false },
+        { points: 15, motif: 'retour', libelle: 'Bonus de retour', cree_le: il_y_a(10), vu: false },
+        { points: -100, motif: 'echange', libelle: 'Bon de 250 DA', cree_le: il_y_a(3), vu: true },
+        { points: 40, motif: 'parrainage', libelle: 'Premier achat de Sara', cree_le: il_y_a(20), vu: true },
+        { points: 111, motif: 'achat', libelle: 'Achat confirmé par le magasin', cree_le: il_y_a(40), vu: true },
+        { points: 20, motif: 'bienvenue', libelle: 'Bonus de bienvenue', cree_le: il_y_a(40), vu: true }
+      ],
+      regles: REGLES, recompenses: RECS, panier: []
+    };
+  }
+  var e = w.FAUX_ETAT = {
+    session: null, mdp: 'motdepasse1', admin: !!opt.admin, appels: [], prochain: 20,
+    compte: opt.neuf ? compteNeuf('Nouveau Client', '0661000000') : compteHabitue(),
+    inscriptions: [],
+    attente: [
+      { id: 14, statut: 'envoyee', articles: [{ nom: 'Adidas Advantage (Noir)', taille: '38', qte: 2, prix: 6500 }, { nom: 'Sweat à capuche STWD (Marron)', taille: 'M', qte: 1, prix: null }], total_estime: 13000, a_confirmer: 1, reception: 'livraison', wilaya: '02 Chlef', montant: null, points: 0, origine: 'site', cree_le: il_y_a(0.1), traitee_le: null, client: { nom: 'Karim Benali', telephone: '0555123456', niveau: 'Argent' }, bon: { code: 'US-K7M2Q', libelle: 'Bon de 250 DA', statut: 'disponible' } },
+      { id: 15, statut: 'envoyee', articles: [{ nom: 'Puma RS-X (Bleu, gris et crème)', taille: '42', qte: 1, prix: 14900 }], total_estime: 14900, a_confirmer: 0, reception: 'retrait', wilaya: null, montant: null, points: 0, origine: 'site', cree_le: il_y_a(0.5), traitee_le: null, client: { nom: 'Sara Hamdi', telephone: '0770456789', niveau: 'Bronze' }, bon: null }
+    ],
+    faites: [
+      { id: 12, statut: 'confirmee', articles: [{ nom: 'Puma RS-X (Bleu, gris et crème)', taille: '42', qte: 1, prix: 14900 }], total_estime: 14900, a_confirmer: 0, reception: 'livraison', wilaya: '02 Chlef', montant: 14900, points: 85, origine: 'site', cree_le: il_y_a(10), traitee_le: il_y_a(10), client: { nom: 'Karim Benali', telephone: '0555123456', niveau: 'Argent' }, bon: null }
+    ]
+  };
+  function copie(x) { return JSON.parse(JSON.stringify(x)); }
+  function rep(d) { return Promise.resolve({ data: d === undefined ? null : copie(d), error: null }); }
+  function err(m) { return Promise.resolve({ data: null, error: { message: m, code: 'P0001' } }); }
+  function stock(v) { try { if (v) w.localStorage.setItem('usc-session', '{"faux":1}'); else w.localStorage.removeItem('usc-session'); } catch (x) {} }
+  function fiche() { var c = copie(e.compte); delete c.regles; delete c.recompenses; delete c.panier; return c; }
+  function admin() { return e.session && e.admin; }
+  function chiffres(t) { return String(t || '').replace(/\D/g, ''); }
+  if (opt.connecte) { e.session = { user: { id: 'u1' }, access_token: 'jeton' }; stock(true); }
+
+  var rpcs = {
+    mon_compte: function () { return e.session ? rep(e.compte) : err('non_connecte'); },
+    marquer_vus: function () { e.compte.nouveaux = 0; e.compte.mouvements.forEach(function (m) { m.vu = true; }); return rep(null); },
+    maj_profil: function (p) { if (!p.p_nom || p.p_nom.length < 2) return err('nom_invalide'); e.compte.profil.nom = p.p_nom; e.compte.profil.wilaya = p.p_wilaya; return rep(null); },
+    echanger: function (p) {
+      var r = RECS.filter(function (x) { return x.id === p.p_recompense; })[0], b;
+      if (!r) return err('recompense_introuvable');
+      if (e.compte.solde < r.cout) return err('points_insuffisants');
+      b = { id: ++e.prochain, code: 'US-N' + e.prochain + 'XY', libelle: r.nom, cout: r.cout, statut: 'disponible', cree_le: il_y_a(0), en_commande: false };
+      e.compte.bons.unshift(b);
+      e.compte.solde -= r.cout;
+      e.compte.mouvements.unshift({ points: -r.cout, motif: 'echange', libelle: r.nom, cree_le: il_y_a(0), vu: true });
+      return rep({ id: b.id, code: b.code, libelle: b.libelle, solde: e.compte.solde });
+    },
+    annuler_bon: function (p) {
+      var b = e.compte.bons.filter(function (x) { return x.id === p.p_id && x.statut === 'disponible'; })[0];
+      if (!b) return err('bon_introuvable');
+      if (b.en_commande) return err('bon_dans_une_commande');
+      e.compte.bons = e.compte.bons.filter(function (x) { return x !== b; });
+      e.compte.solde += b.cout;
+      return rep({ solde: e.compte.solde });
+    },
+    creer_commande: function (p) {
+      var total = 0, ac = 0, id = ++e.prochain;
+      if (!e.session) return err('non_connecte');
+      if (opt.panne) return err('trop_de_commandes');
+      p.p_articles.forEach(function (a) { if (a.prix == null) ac += a.qte; else total += a.prix * a.qte; });
+      e.compte.commandes.unshift({ id: id, statut: 'envoyee', articles: p.p_articles, total_estime: total, a_confirmer: ac, montant: null, points: 0, origine: 'site', bon_id: p.p_bon, cree_le: il_y_a(0) });
+      e.compte.bons.forEach(function (b) { if (b.id === p.p_bon) b.en_commande = true; });
+      e.compte.panier = [];
+      return rep({ id: id });
+    },
+    annuler_ma_commande: function (p) {
+      var k = e.compte.commandes.filter(function (x) { return x.id === p.p_id && x.statut === 'envoyee'; })[0];
+      if (!k) return err('commande_introuvable');
+      k.statut = 'annulee';
+      e.compte.bons.forEach(function (b) { if (b.id === k.bon_id) b.en_commande = false; });
+      return rep(null);
+    },
+    est_admin: function () { return rep(!!admin()); },
+    admin_commandes: function (p) { return admin() ? rep(p.p_statut === 'confirmee' ? e.faites : e.attente) : err('reserve_magasin'); },
+    confirmer_commande: function (p) {
+      var k = e.attente.filter(function (x) { return x.id === p.p_id; })[0], points;
+      if (!admin()) return err('reserve_magasin');
+      if (!k) return err('deja_traitee');
+      points = Math.floor(p.p_montant / 100 * (k.client.niveau === 'Argent' ? 1.2 : 1));
+      e.attente = e.attente.filter(function (x) { return x !== k; });
+      k.statut = 'confirmee'; k.montant = p.p_montant; k.points = points; k.traitee_le = il_y_a(0);
+      e.faites.unshift(k);
+      return rep({ points: points, solde: 340 + points });
+    },
+    annuler_commande: function (p) {
+      if (!admin()) return err('reserve_magasin');
+      e.attente = e.attente.filter(function (x) { return x.id !== p.p_id; });
+      return rep(null);
+    },
+    ajouter_achat: function (p) {
+      if (!admin()) return err('reserve_magasin');
+      if (chiffres(p.p_telephone) !== '0555123456') return err('client_introuvable');
+      return rep({ nom: 'Karim Benali', points: Math.floor(p.p_montant / 100 * 1.2), solde: 340 + Math.floor(p.p_montant / 100 * 1.2), id: ++e.prochain });
+    },
+    admin_client: function (p) {
+      if (!admin()) return err('reserve_magasin');
+      return chiffres(p.p_telephone) === '0555123456' ? rep(fiche()) : err('client_introuvable');
+    },
+    utiliser_bon: function (p) {
+      if (!admin()) return err('reserve_magasin');
+      return String(p.p_code).toUpperCase() === 'US-K7M2Q' ? rep({ libelle: 'Bon de 250 DA', code: 'US-K7M2Q' }) : err('bon_introuvable');
+    },
+    ajuster_points: function (p) {
+      if (!admin()) return err('reserve_magasin');
+      if (opt.sansAjustement) return Promise.resolve({ data: null, error: { message: 'Could not find the function public.ajuster_points', code: 'PGRST202' } });
+      e.compte.solde += p.p_points;
+      return rep({ nom: 'Karim Benali', solde: e.compte.solde });
+    }
+  };
+  var ecouteurs = [];
+  var faux = {
+    auth: {
+      getSession: function () { return Promise.resolve({ data: { session: e.session }, error: null }); },
+      signInWithPassword: function (c) {
+        var tel = String(c.email).split('@')[0];
+        if (tel !== e.compte.profil.telephone || c.password !== e.mdp) return Promise.resolve({ data: { user: null, session: null }, error: { message: 'Invalid login credentials', status: 400 } });
+        e.session = { user: { id: 'u1' }, access_token: 'jeton' };
+        stock(true);
+        return Promise.resolve({ data: { user: e.session.user, session: e.session }, error: null });
+      },
+      signOut: function () {
+        e.session = null;
+        stock(false);
+        ecouteurs.forEach(function (f) { f('SIGNED_OUT', null); });
+        return Promise.resolve({ error: null });
+      },
+      updateUser: function (u) {
+        if (u.password === e.mdp) return Promise.resolve({ data: null, error: { message: 'New password should be different from the old password.', status: 422 } });
+        e.mdp = u.password;
+        return Promise.resolve({ data: {}, error: null });
+      },
+      onAuthStateChange: function (f) { ecouteurs.push(f); return { data: { subscription: { unsubscribe: function () {} } } }; }
+    },
+    rpc: function (nom, params) {
+      e.appels.push([nom, params || null]);
+      return rpcs[nom] ? rpcs[nom](params || {}) : err('fonction_inconnue');
+    },
+    from: function (table) {
+      return { upsert: function (v) {
+        e.appels.push(['upsert:' + table, v]);
+        if (table === 'paniers') e.compte.panier = copie(v.contenu);
+        return Promise.resolve({ error: null });
+      } };
+    }
+  };
+  w.supabase = { createClient: function () { return faux; } };
+
+  /* Les deux fonctions appelées directement : inscription et mot de passe provisoire */
+  var vraiFetch = w.fetch;
+  w.fetch = function (url, o) {
+    var corps, json = function (statut, d) { return Promise.resolve({ ok: statut < 300, status: statut, json: function () { return Promise.resolve(d); } }); };
+    if (/\/functions\/v1\/inscription/.test(url)) {
+      corps = JSON.parse(o.body);
+      e.inscriptions.push(corps);
+      if (corps.telephone === '0555123456') return json(409, { erreur: 'deja_inscrit' });
+      if (corps.parrain && corps.parrain !== 'K7M2QX') return json(400, { erreur: 'parrain' });
+      e.compte = compteNeuf(corps.nom, corps.telephone);
+      e.mdp = corps.mot_de_passe;
+      return json(200, { ok: true });
+    }
+    if (/\/functions\/v1\/reinit-mdp/.test(url)) {
+      corps = JSON.parse(o.body);
+      if (!admin()) return json(403, { erreur: 'reserve_magasin' });
+      if (chiffres(corps.telephone) !== '0555123456') return json(404, { erreur: 'client_introuvable' });
+      return json(200, { ok: true, nom: 'Karim Benali', mot_de_passe: 'aB3dE5fG7h' });
+    }
+    return vraiFetch ? vraiFetch.apply(w, arguments) : Promise.reject(new Error('reseau'));
+  };
+})(window);
+</script>
+<script src="gestion.js"></script>
+</body>
+</html>
