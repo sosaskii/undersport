@@ -104,7 +104,7 @@ html.anim [data-entree].vu,html.anim .filet.vu{transform:none}
 @keyframes fondu{from{opacity:0}}
 @keyframes allume{0%{filter:brightness(0);transform:translateX(16%) scale(1.22)}45%{filter:brightness(.35)}100%{filter:brightness(1);transform:none}}
 </style>
-<section aria-hidden="true" class="hero" id="accueil">
+<section class="hero" id="accueil">
   <div class="bloc">
     <div class="hero-texte">
       <h1 aria-label="Le sport original, livré partout."><span aria-hidden="true"><span class="m"><i>Le sport</i></span> <span class="m"><i>original,</i></span> <span class="m"><i>livré</i></span> <span class="m"><i>partout.</i></span></span></h1>
@@ -151,7 +151,7 @@ html.recit-on .carte58{left:20px;right:20px;top:calc(50% + 34px);translate:0 -50
 html.recit-on .carte58 li{opacity:.2;transition:opacity .4s}
 html.recit-on .carte58 li.lu{opacity:1}
 </style>
-<section aria-hidden="true" class="recit" id="recit" aria-label="Du magasin de Chlef aux 58 wilayas">
+<section class="recit" id="recit" aria-label="Du magasin de Chlef aux 58 wilayas">
   <div class="recit-scene">
     <h2 class="ligne" id="rc-1">Original jusque dans les détails.</h2>
     <h2 class="ligne" id="rc-2">Photographié chez nous, à Chlef.</h2>
@@ -171,7 +171,7 @@ html.recit-on .carte58 li.lu{opacity:1}
 @media (hover:hover){.rayon:hover img{transform:scale(1.04)}.rayon:hover svg{transform:translateX(5px)}}
 @media (min-width:860px){.rayons .bloc{grid-template-columns:1.6fr 1fr 1fr 1fr 1fr;gap:14px}.rayon,.rayon:first-child{grid-column:auto;aspect-ratio:auto;height:400px}}
 </style>
-<section aria-hidden="true" class="rayons" id="rayons" aria-label="Les rayons">
+<section class="rayons" id="rayons" aria-label="Les rayons">
   <div class="bloc">
     <button type="button" class="rayon" data-rayon="baskets"><img src="produits/adidas-originals.jpg" alt="" style="object-position:50% 58%"><span class="leg">Baskets<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></button>
     <button type="button" class="rayon" data-rayon="sweats"><img src="produits/sweat-stwd-marron-s1.jpg" alt="" style="object-position:50% 20%"><span class="leg">Sweats<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></button>
@@ -221,7 +221,7 @@ html.recit-on .carte58 li.lu{opacity:1}
 @media (hover:hover) and (min-width:860px){.article .lien{display:none}.tuile .rapide{display:inline-flex}.tuile .attente{transition:opacity .3s}.article:hover .rapide,.article:focus-within .rapide{opacity:1;transform:none}.article:hover .attente,.article:focus-within .attente{opacity:0}}
 .arr-note{margin-top:36px;padding-top:18px;border-top:1px solid var(--filet);max-width:none;font-size:14px;color:var(--second)}
 </style>
-<section aria-hidden="true" class="arrivages" id="arrivages" aria-labelledby="t-arrivages">
+<section class="arrivages" id="arrivages" aria-labelledby="t-arrivages">
   <div class="bloc">
     <h2 class="t2" id="t-arrivages">En ce moment au magasin</h2>
     <div class="filtres marques" role="group" aria-label="Filtrer les articles">
@@ -318,7 +318,7 @@ html.recit-on .carte58 li.lu{opacity:1}
 .appel a{color:var(--noir);white-space:nowrap;text-underline-offset:3px}
 @media (min-width:860px){.com-grille{grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:72px;align-items:start}}
 </style>
-<section aria-hidden="true" class="commander" id="commander" aria-labelledby="t-commander">
+<section class="commander" id="commander" aria-labelledby="t-commander">
   <div class="bloc com-grille">
     <div>
       <h2 class="t2" id="t-commander">Commander sur WhatsApp</h2>
@@ -372,7 +372,7 @@ html.recit-on .carte58 li.lu{opacity:1}
 body{padding-bottom:70px}
 @media (min-width:860px){.barre{display:none}body{padding-bottom:0}.magasin{grid-template-columns:1fr 1fr}.magasin figure{position:relative}.magasin figure img{position:absolute;inset:0}.mag-texte{padding:80px max(20px,calc((100vw - 1280px)/2)) 80px 64px}}
 </style>
-<section aria-hidden="true" class="magasin" id="magasin" aria-labelledby="t-magasin">
+<section class="magasin" id="magasin" aria-labelledby="t-magasin">
   <figure><img src="facade.jpg" alt="L'enseigne du magasin Under Sport à Chlef, en grandes lettres claires sur une façade gris ardoise" width="1395" height="1086" loading="lazy"></figure>
   <div class="mag-texte">
     <h2 class="t2" id="t-magasin">Passez nous voir à Chlef</h2>
@@ -384,7 +384,7 @@ body{padding-bottom:70px}
     </dl>
   </div>
 </section>
-<footer aria-hidden="true" class="pied">
+<footer class="pied">
   <div class="bloc"><img src="logo.png" alt="Under Sport Chlef" width="405" height="175"><p>Livraison dans les 58 wilayas</p></div>
 </footer>
 <style>
@@ -769,7 +769,7 @@ html.vt .fiche-art[open]{animation:none}
   });
 })();
 </script>
-<style>.long .tiroir{position:absolute;height:auto;min-height:100%;overflow:visible}.long .tr-corps{flex:none;overflow:visible}</style>
+<style>section,footer{display:none!important}body{min-height:100vh;background:#8a8a8a}</style>
 <script>
 /* Faux Supabase pour les essais et les pages d'aperçu : tout reste en mémoire, rien ne part sur le réseau.
    Options dans window.FAUX : { connecte, admin, neuf } ; l'état est visible dans window.FAUX_ETAT. */
