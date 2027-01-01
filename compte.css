@@ -116,3 +116,12 @@
 .usc-toast::before{content:"";flex:none;width:10px;height:10px;border-radius:50%;background:var(--rouge)}
 @keyframes usc-toast{from{transform:translateY(24px);opacity:0}}
 @media (min-width:860px){.usc-toast{left:auto;right:24px;bottom:24px;margin:0}}
+
+/* Bande noire au-dessus des articles : le programme, ou le solde du client connecté */
+.fid-bande{background:var(--noir);color:var(--blanc)}
+.fid-bande .bloc{display:flex;flex-wrap:wrap;align-items:center;gap:6px 20px;padding-block:18px}
+.fid-bande strong{font-size:18px;line-height:1.25;font-weight:600}
+.fid-bande span{flex:1 1 240px;font-size:15px;line-height:1.4;color:var(--sur-noir)}
+.fid-bande .btn{min-height:44px;border-color:var(--blanc);background:var(--blanc);color:var(--noir)}
+.fid-bande .btn:hover{border-color:var(--sur-noir);background:var(--sur-noir);color:var(--noir)}
+@media (max-width:519px){.fid-bande .btn{width:100%;margin-top:8px}}

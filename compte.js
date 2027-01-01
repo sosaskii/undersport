@@ -80,7 +80,7 @@
   var onglet = lire(K_DEJA) ? 'entrer' : 'creer';
   var aValider = 0, bonNeuf = '', banniere = 0, bonChoisi = '', retourPanier = false, dernierChargement = 0;
   var dernierEnvoi = null, minuterie = null, toastActuel = null;
-  var dlg, corps, bouton, ptsEntete, pastille;
+  var dlg, corps, bouton, ptsEntete, pastille, bande = null;
 
   /* Supabase : chargé à la demande */
   function bibliotheque() {
@@ -235,6 +235,34 @@
     if (a) ptsEntete.firstChild.nodeValue = nb(a.s);
     pastille.hidden = !(a && a.d);
     bouton.setAttribute('aria-label', a ? 'Mon compte, ' + pts(a.s) : 'Mon compte : me connecter ou créer un compte');
+    majBande(a);
+  }
+  function majBande(a) {
+    var cible = $('arrivages'), r = regles(), rec = recompenses()[0], suivante, contenu;
+    if (!cible || !cible.parentNode) return;
+    if (!bande) {
+      bande = el('aside', { classe: 'fid-bande', id: 'fidelite', 'aria-label': 'Programme de fidélité' });
+      bande.addEventListener('click', function (e) { if (e.target.closest('button')) ouvrir(); });
+      cible.parentNode.insertBefore(bande, cible);
+    }
+    if (compte) {
+      suivante = recompenses().filter(function (x) { return x.cout > compte.solde; })[0];
+      contenu = [
+        el('strong', { texte: pts(compte.solde) + ' sur votre compte' }),
+        el('span', { texte: suivante ? 'Encore ' + pts(suivante.cout - compte.solde) + ' avant : ' + suivante.nom + '.' : 'Toutes les récompenses sont à votre portée.' }),
+        el('button', { type: 'button', classe: 'btn', texte: 'Voir mon compte' })
+      ];
+    } else if (a) {
+      contenu = [el('strong', { texte: pts(a.s) + ' sur votre compte' }), el('span'), el('button', { type: 'button', classe: 'btn', texte: 'Voir mon compte' })];
+    } else {
+      contenu = [
+        el('strong', { texte: 'Vos achats vous rapportent des points' }),
+        el('span', { texte: '1 point tous les ' + da(r.da_par_point) + ". " + rec.cout + ' points = ' + rec.nom + '.' }),
+        el('button', { type: 'button', classe: 'btn', texte: lire(K_DEJA) ? 'Me connecter' : 'Créer mon compte' })
+      ];
+    }
+    bande.textContent = '';
+    bande.appendChild(el('div', { classe: 'bloc' }, contenu));
   }
   function toast(texte, suite) {
     fermerToast();
@@ -285,6 +313,7 @@
     fermerToast();
     preparerBanniere();
     if (etat === 'invite' && lire(K_SESSION)) reprendre();
+    else if (etat === 'invite') bibliotheque().catch(function () {});
     rendre();
     if (!dlg.open) dlg.showModal();
     corps.scrollTop = 0;
