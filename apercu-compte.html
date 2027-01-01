@@ -761,6 +761,9 @@ html.vt .fiche-art[open]{animation:none}
   if (q.get('long')) document.documentElement.classList.add('long');
   window.addEventListener('load', function () {
     setTimeout(function () {
+      var w = document.getElementById('cmd-wilaya'), pw = document.getElementById('pn-wilaya');
+      while (w.options.length > 4) w.remove(4);
+      while (pw && pw.options.length > 4) pw.remove(4);
       if (q.get('panier')) document.querySelector('[data-article]').click();
       if (q.get('ouvrir')) { window.USC.compte.ouvrir(q.get('onglet') || undefined); (q.get('plis') || '').split(',').forEach(function (id) { var d = id && document.getElementById(id); if (d) d.open = true; }); }
       var c = document.querySelector('dialog[open] .tr-corps');
@@ -769,7 +772,7 @@ html.vt .fiche-art[open]{animation:none}
   });
 })();
 </script>
-<style>section,footer{display:none!important}body{min-height:100vh;background:#8a8a8a}</style>
+<style>body > section,body > footer{display:none!important}body{min-height:100vh;background:#8a8a8a}</style>
 <script>
 /* Faux Supabase pour les essais et les pages d'aperçu : tout reste en mémoire, rien ne part sur le réseau.
    Options dans window.FAUX : { connecte, admin, neuf } ; l'état est visible dans window.FAUX_ETAT. */
